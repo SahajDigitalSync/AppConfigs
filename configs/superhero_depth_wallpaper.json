@@ -301,6 +301,14 @@
         "title": "Premium Parallax Wallpapers",
         "body": "Join the waitlist for a free trial"
       },
+      "event": {
+        "theme": "doomsday",
+        "date": "2026-12-18",
+        "cta": "Join the waitlist",
+        "countdown_label": "Days left to join",
+        "fab_label": "3D before Doomsday",
+        "joined_body": "Your free 3D wallpaper is locked in"
+      },
       "preview": {
         "wallpaper_ids": [
           "originals/pinterest_5d04292ee286206a3dd9fe1fd4375b2a.jpeg",
