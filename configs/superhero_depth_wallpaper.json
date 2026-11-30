@@ -53,7 +53,7 @@
       },
       "six_months": {
         "android": {
-          "enabled": true,
+          "enabled": false,
           "order": 3,
           "is_default_selected": false,
           "product_id": "superhero_sub_6months",
@@ -98,7 +98,7 @@
       },
       "weekly": {
         "android": {
-          "enabled": true,
+          "enabled": false,
           "order": 6,
           "is_default_selected": false,
           "product_id": "superhero_sub_weekly",
