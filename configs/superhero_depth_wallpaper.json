@@ -68,7 +68,7 @@
       },
       "three_months": {
         "android": {
-          "enabled": true,
+          "enabled": false,
           "order": 4,
           "is_default_selected": false,
           "product_id": "superhero_sub_3months",
