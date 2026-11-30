@@ -290,7 +290,13 @@
         "body": "Claim Free 3D Spatial Effect"
       },
       "preview": {
-        "wallpaper_name": "Bajrang Bali"
+        "wallpaper_name": "Bajrang Bali",
+        "wallpaper_ids": [
+          "originals/pinterest_4b82224b0733565b93ecae58e8303cc6.jpeg",
+          "originals/pinterest_de46a7afb7244d9a13f74b4e8c070d96.jpeg",
+          "originals/pinterest_e178ae7a3f43ddfbca8f85835b7b1a0f.jpeg",
+          "originals/pinterest_649ff4a26ce44c3cf91952583326652c.jpeg"
+        ]
       }
     }
   },
