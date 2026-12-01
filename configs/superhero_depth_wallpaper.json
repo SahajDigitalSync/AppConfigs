@@ -322,7 +322,6 @@
     },
     "paywall": {
       "showcase_enabled": true,
-      "special_enabled": false,
       "auto_advance_seconds": 5,
       "wall_wallpaper_ids": [
         "originals/pinterest_01c7a5534f580fd43404bb1b9af21a57.jpeg",
@@ -386,7 +385,7 @@
         "originals/pinterest_9d4e16e86d16845e46857d9a9fabd997.jpeg",
         "originals/pinterest_a20749d58693a5226dbb71b39f5f262a.jpeg"
       ],
-      "special_wallpaper_ids": [
+      "spatial_wallpaper_ids": [
         "originals/pinterest_31a03137618d20ee51bc9e816867ff4f.png",
         "originals/pinterest_3a8d570c9372652994cd825bea354503.jpeg",
         "originals/pinterest_5d04292ee286206a3dd9fe1fd4375b2a.jpeg",
