@@ -298,6 +298,34 @@
           "originals/pinterest_649ff4a26ce44c3cf91952583326652c.jpeg"
         ]
       }
+    },
+    "paywall": {
+      "showcase_enabled": true,
+      "auto_advance_seconds": 5,
+      "wall_wallpaper_ids": [
+        "originals/pinterest_0e820ae8d83c1f4dab5362a54690176a.jpeg",
+        "originals/pinterest_0fc2eaf4ce600999a700d119cf97e9a4.jpeg",
+        "originals/pinterest_151fe981ba8945bc2622faef5422dbfd.jpeg",
+        "originals/pinterest_323373dd26d43d719a95f20e15df666a.jpeg",
+        "originals/pinterest_753745b7e4083807872fef704b28ca64.jpeg",
+        "originals/pinterest_aded53d58c6ff78ce326210859cddac8.jpeg",
+        "originals/pinterest_b3f0e993a94d6050cebff94d5cc340e9.jpeg",
+        "originals/pinterest_bacd76853f1b23be70f6ab77a3efa48a.jpeg",
+        "originals/pinterest_e436c9e4968f827ff1d048f97eb48ddb.jpeg",
+        "originals/pinterest_ff51fea6a501018fb4c92b9197e94862.jpeg"
+      ],
+      "spatial_wallpaper_ids": [
+        "originals/pinterest_0e820ae8d83c1f4dab5362a54690176a.jpeg",
+        "originals/pinterest_0fc2eaf4ce600999a700d119cf97e9a4.jpeg",
+        "originals/pinterest_151fe981ba8945bc2622faef5422dbfd.jpeg",
+        "originals/pinterest_753745b7e4083807872fef704b28ca64.jpeg",
+        "originals/pinterest_b3f0e993a94d6050cebff94d5cc340e9.jpeg"
+      ],
+      "edit_wallpaper_id": "originals/pinterest_0e820ae8d83c1f4dab5362a54690176a.jpeg",
+      "collections": [
+        "Krishna",
+        "Lord Hanuman"
+      ]
     }
   },
   "_remove_after_migration": "TEMPORARY: the keys below (show_spatial, show_custom_wallpaper, show_coupon_offer_banner, coupon_offer_banner_title, coupon_offer_banner_body, coupon_offer_banner) are read only by app builds released before feature_config. Delete them, and this note, once nearly all users are on a build that reads feature_config.",
