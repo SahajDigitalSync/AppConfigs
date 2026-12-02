@@ -298,14 +298,14 @@
     "offer": {
       "enabled": true,
       "banner": {
-        "title": "Premium Parallax Wallpapers",
-        "body": "Join the waitlist for a free trial"
+        "title": "Your first 3D wallpaper is free",
+        "body": "Moves in 3D as you tilt"
       },
       "event": {
         "theme": "doomsday",
         "date": "2026-12-18",
-        "cta": "Join the waitlist",
-        "countdown_label": "Days left to join",
+        "cta": "Claim my free 3D wallpaper",
+        "countdown_label": "Days to claim",
         "fab_label": "3D before Doomsday",
         "joined_body": "Your free 3D wallpaper is locked in"
       },
