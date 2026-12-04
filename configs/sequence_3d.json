@@ -39,8 +39,8 @@
         "enabled": false,
         "on_cold_start": true,
         "on_resume": true,
-        "skip_first_sessions": 3,
-        "min_background_seconds": 30,
+        "skip_first_sessions": 1,
+        "min_background_seconds": 10,
         "min_gap_seconds": 240
       }
     }
