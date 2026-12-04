@@ -16,15 +16,15 @@
       },
       "level_complete": {
         "enabled": true,
-        "interval": 1
+        "interval": "2"
       },
       "hint_button": {
         "enabled": true,
-        "reward_count": 1
+        "reward_count": "3"
       },
       "undo_multistep": {
         "enabled": true,
-        "reward_count": 1
+        "reward_count": "3"
       },
       "unlock_level": {
         "enabled": false
@@ -34,7 +34,7 @@
       },
       "app_open": {
         "enabled": false,
-        "min_background_seconds": 30
+        "min_background_seconds": 10
       }
     }
   },
