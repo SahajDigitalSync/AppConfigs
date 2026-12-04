@@ -282,7 +282,7 @@
   },
   "feature_config": {
     "visibility": {
-      "show_spatial": false,
+      "show_spatial": true,
       "show_custom_wallpaper": false
     },
     "offer": {
