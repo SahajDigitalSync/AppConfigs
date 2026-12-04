@@ -12,7 +12,7 @@
     },
     "placements": {
       "gameplay_banner": {
-        "enabled": true
+        "enabled": false
       },
       "level_complete": {
         "enabled": true,
