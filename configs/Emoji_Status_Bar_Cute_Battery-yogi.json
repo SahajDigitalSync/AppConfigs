@@ -1,0 +1,335 @@
+{
+  "update_config": {
+    "latest_version": "",
+    "min_required_version": "",
+    "store_url_android": "",
+    "update_message": ""
+  },
+  "maintenance_config": {
+    "enabled": false,
+    "title": "",
+    "message": ""
+  },
+  "app_urls": {
+    "privacy_policy": "",
+    "terms_of_service": "",
+    "share_app_android": "",
+    "support_email": ""
+  },
+  "subscription_config": {
+    "enabled": false,
+    "show_subscriptions_android": false,
+    "require_login_before_purchase": false,
+    "plans": {
+      "lifetime": {
+        "android": {
+          "enabled": false,
+          "order": 0,
+          "is_default_selected": false,
+          "product_id": "",
+          "base_plan_id": "",
+          "title": "",
+          "subtitle": "",
+          "badge": "",
+          "discount_percent": 0,
+          "original_price": "",
+          "fallback_price": ""
+        }
+      },
+      "yearly": {
+        "android": {
+          "enabled": false,
+          "order": 0,
+          "is_default_selected": false,
+          "product_id": "",
+          "base_plan_id": "",
+          "title": "",
+          "subtitle": "",
+          "badge": "",
+          "discount_percent": 0,
+          "original_price": "",
+          "fallback_price": ""
+        }
+      },
+      "six_months": {
+        "android": {
+          "enabled": false,
+          "order": 0,
+          "is_default_selected": false,
+          "product_id": "",
+          "base_plan_id": "",
+          "title": "",
+          "subtitle": "",
+          "badge": null,
+          "discount_percent": 0,
+          "original_price": "",
+          "fallback_price": ""
+        }
+      },
+      "three_months": {
+        "android": {
+          "enabled": false,
+          "order": 0,
+          "is_default_selected": false,
+          "product_id": "",
+          "base_plan_id": "",
+          "title": "",
+          "subtitle": "",
+          "badge": null,
+          "discount_percent": 0,
+          "original_price": "",
+          "fallback_price": ""
+        }
+      },
+      "monthly": {
+        "android": {
+          "enabled": false,
+          "order": 0,
+          "is_default_selected": false,
+          "product_id": "",
+          "base_plan_id": "",
+          "title": "",
+          "subtitle": "",
+          "badge": null,
+          "discount_percent": 0,
+          "original_price": null,
+          "fallback_price": ""
+        }
+      },
+      "weekly": {
+        "android": {
+          "enabled": false,
+          "order": 0,
+          "is_default_selected": false,
+          "product_id": "",
+          "base_plan_id": "",
+          "title": "",
+          "subtitle": "",
+          "badge": null,
+          "discount_percent": 0,
+          "original_price": null,
+          "fallback_price": ""
+        }
+      }
+    }
+  },
+  "ads_config": {
+    "show_ads": false,
+    "show_ads_android": false,
+    "grant_reward_on_ad_unavailable": false,
+    "network_config": {
+      "active_network": "",
+      "enable_fallback": false,
+      "fallback_order": []
+    },
+    "network_keys": {
+      "admob": {
+        "android": {
+          "app_id": "",
+          "banner": "",
+          "interstitial": "",
+          "rewarded": "",
+          "native": "",
+          "app_open": ""
+        }
+      },
+      "unity": {
+        "android": {
+          "game_id": "",
+          "test_mode": false,
+          "banner": "",
+          "interstitial": "",
+          "rewarded": ""
+        }
+      },
+      "ironsource": {
+        "android": {
+          "app_key": "",
+          "banner": "",
+          "interstitial": "",
+          "rewarded": ""
+        }
+      }
+    },
+    "placements": {
+      "collection_screen": {
+        "enabled": false,
+        "banner": {
+          "enabled": false,
+          "toggle_duration": 0
+        },
+        "native_ad": {
+          "enabled": false,
+          "interval": 0
+        },
+        "collection_detail_screen": {
+          "enabled": false,
+          "native_ad": {
+            "enabled": false,
+            "interval": 0
+          }
+        }
+      },
+      "wallpaper_apply_sheet": {
+        "enabled": false,
+        "banner": {
+          "enabled": false,
+          "toggle_duration": 0
+        }
+      },
+      "explore_screen": {
+        "enabled": false,
+        "native_ad": {
+          "enabled": false,
+          "interval": 0
+        }
+      },
+      "favorites_screen": {
+        "enabled": false,
+        "native_ad": {
+          "enabled": false,
+          "interval": 0
+        }
+      },
+      "navigation_ad": {
+        "enabled": false,
+        "show_interstitial": false,
+        "show_rewarded": false,
+        "time_config": {
+          "enabled": false,
+          "seconds": 0
+        },
+        "frequency_config": {
+          "enabled": false,
+          "frequency": 0
+        },
+        "bottom_nav": {
+          "enabled": false
+        },
+        "category_switch": {
+          "enabled": false
+        },
+        "view_all": {
+          "enabled": false
+        }
+      },
+      "open_wallpaper_ad": {
+        "enabled": false,
+        "normal": {
+          "enabled": false,
+          "show_interstitial": false,
+          "show_rewarded": false,
+          "frequency": 0
+        },
+        "premium": {
+          "enabled": false,
+          "show_interstitial": false,
+          "show_rewarded": false,
+          "frequency": 0
+        },
+        "open_premium_wallpaper_dialog": {
+          "enabled": false,
+          "allow_ads_unlock": false,
+          "allow_buy_premium": false,
+          "ads_to_unlock": 0,
+          "show_rewarded": false,
+          "show_interstitial": false
+        },
+        "free_tier_config": {
+          "enabled": false,
+          "daily_limit": 0,
+          "sheet_title": "",
+          "sheet_subtitle": "",
+          "allow_rewarded_unlock": false,
+          "ads_to_unlock": 0,
+          "show_rewarded": false,
+          "show_interstitial": false
+        }
+      },
+      "preview_screen": {
+        "enabled": false,
+        "open_editor_ad": {
+          "enabled": false,
+          "show_interstitial": false,
+          "show_rewarded": false,
+          "frequency": 0
+        },
+        "set_wallpaper_ad": {
+          "enabled": false,
+          "show_interstitial": false,
+          "show_rewarded": false,
+          "frequency": 0,
+          "premium_wallpaper_dialog": {
+            "enabled": false,
+            "sheet_title": "",
+            "sheet_subtitle": "",
+            "buy_premium": {
+              "enabled": false
+            },
+            "watch_ad": {
+              "enabled": false,
+              "ads_to_unlock": 0,
+              "show_rewarded": false,
+              "show_interstitial": false
+            }
+          }
+        },
+        "spatial_toggle": {
+          "enabled": false,
+          "show_interstitial": false,
+          "show_rewarded": false,
+          "frequency": 0
+        }
+      },
+      "app_open_ad": {
+        "enabled": false,
+        "show_on_cold_start": false,
+        "show_on_resume": false
+      }
+    }
+  },
+  "feature_config": {
+    "visibility": {
+      "show_spatial": false,
+      "show_custom_wallpaper": false
+    },
+    "offer": {
+      "enabled": false,
+      "banner": {
+        "title": "",
+        "body": ""
+      },
+      "event": {
+        "theme": "",
+        "date": "",
+        "cta": "",
+        "countdown_label": "",
+        "fab_label": "",
+        "joined_body": ""
+      },
+      "preview": {
+        "wallpaper_ids": []
+      }
+    },
+    "paywall": {
+      "showcase_enabled": false,
+      "auto_advance_seconds": 0,
+      "wall_wallpaper_ids": [],
+      "spatial_wallpaper_ids": [],
+      "edit_wallpaper_id": "",
+      "collections": []
+    }
+  },
+  "_remove_after_migration": "",
+  "show_spatial": false,
+  "show_custom_wallpaper": false,
+  "offer_banner": {
+    "enabled": false,
+    "title": "",
+    "body": "",
+    "form_url": ""
+  },
+  "offer_preview_wallpaper": {
+    "wallpaper_ids": []
+  }
+}
