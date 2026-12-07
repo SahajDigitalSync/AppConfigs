@@ -266,6 +266,20 @@
             }
           }
         },
+        "editor_sheet": {
+          "enabled": true,
+          "sheet_title": "Premium Feature",
+          "sheet_subtitle": "Upgrade to Pro to use every feature, or watch an ad to unlock this one.",
+          "buy_premium": {
+            "enabled": true
+          },
+          "watch_ad": {
+            "enabled": true,
+            "ads_to_unlock": 1,
+            "show_rewarded": true,
+            "show_interstitial": false
+          }
+        },
         "spatial_toggle": {
           "enabled": true,
           "show_interstitial": false,
