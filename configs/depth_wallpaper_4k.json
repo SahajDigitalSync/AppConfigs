@@ -299,7 +299,12 @@
         "body": "Join the waitlist for a free trial"
       },
       "preview": {
-        "wallpaper_ids": []
+        "wallpaper_ids": [
+          "originals/pinterest_71eb47976925c1b07519447d7d603415.jpeg",
+          "originals/pinterest_3df00028773dc5354bbbdbeebec9956d.jpeg",
+          "originals/pinterest_8c7387d32685817ea6cb0f8aca00789f.jpeg",
+          "originals/pinterest_4306935f1affb127d75d58301c6b119b.jpeg"
+        ]
       }
     },
     "paywall": {
