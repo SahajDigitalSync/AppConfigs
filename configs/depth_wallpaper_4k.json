@@ -293,7 +293,7 @@
       "show_custom_wallpaper": false
     },
     "offer": {
-      "enabled": false,
+      "enabled": true,
       "banner": {
         "title": "Premium Parallax Wallpapers",
         "body": "Join the waitlist for a free trial"
