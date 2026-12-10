@@ -158,7 +158,7 @@
         },
         "native_ad": {
           "enabled": true,
-          "interval": 1
+          "interval": 2
         },
         "collection_detail_screen": {
           "enabled": true,
