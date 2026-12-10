@@ -1,0 +1,144 @@
+{
+  "update_config": {
+    "latest_version": "",
+    "min_required_version": "",
+    "store_url_android": "",
+    "store_url_ios": "",
+    "update_message": ""
+  },
+  "app_urls": {
+    "privacy_policy": "",
+    "share_app_android": "",
+    "share_app_ios": "",
+    "support_email": ""
+  },
+  "ads_config": {
+    "show_ads": false,
+    "show_ads_android": false,
+    "show_ads_ios": false,
+    "ad_ids": {
+      "android": {
+        "banner": "",
+        "interstitial": "",
+        "rewarded": ""
+      },
+      "ios": {
+        "banner": "",
+        "interstitial": "",
+        "rewarded": ""
+      }
+    },
+    "placements": {
+      "home_banner": {
+        "enabled": false
+      },
+      "gameplay_banner": {
+        "enabled": false,
+        "toggle_duration": 0
+      },
+      "level_complete": {
+        "enabled": false,
+        "show_interstitial": false,
+        "show_rewarded": false,
+        "frequency": 0
+      },
+      "game_over_continue": {
+        "enabled": false,
+        "show_interstitial": false,
+        "show_rewarded": false
+      },
+      "back_to_home": {
+        "enabled": false,
+        "show_interstitial": false,
+        "show_rewarded": false
+      },
+      "level_select": {
+        "enabled": false,
+        "show_interstitial": false,
+        "show_rewarded": false
+      },
+      "hint": {
+        "enabled": false,
+        "show_interstitial": false,
+        "show_rewarded": false
+      },
+      "erase": {
+        "enabled": false,
+        "show_interstitial": false,
+        "show_rewarded": false
+      },
+      "magic_wand": {
+        "enabled": false,
+        "show_interstitial": false,
+        "show_rewarded": false,
+        "arrow_count": 0
+      }
+    }
+  },
+  "admob_publisher_id": "",
+  "power_ups": {
+    "hint": {
+      "star_cost": 0,
+      "ads_required": 0,
+      "uses_per_reward": 0
+    },
+    "erase": {
+      "star_cost": 0,
+      "ads_required": 0,
+      "uses_per_reward": 0
+    },
+    "magic_wand": {
+      "star_cost": 0,
+      "ads_required": 0,
+      "uses_per_reward": 0
+    }
+  },
+  "iap_config": {
+    "enabled": false,
+    "show_iap_android": false,
+    "show_iap_ios": false,
+    "plans": [
+      {
+        "id": "",
+        "enabled": false,
+        "product_type": "",
+        "android": {
+          "enabled": false,
+          "order": 0,
+          "product_id": "",
+          "purchase_option_id": "",
+          "tag": "",
+          "title": "",
+          "subtitle": "",
+          "badge": "",
+          "discount_percent": 0,
+          "fallback_price": "",
+          "rewards": {
+            "remove_ads": false,
+            "coins": 0,
+            "hints": 0,
+            "erasers": 0,
+            "magic_wands": 0
+          }
+        },
+        "ios": {
+          "enabled": false,
+          "order": 0,
+          "product_id": "",
+          "title": "",
+          "subtitle": "",
+          "badge": "",
+          "discount_percent": 0,
+          "fallback_price": "",
+          "rewards": {
+            "remove_ads": false,
+            "coins": 0,
+            "hints": 0,
+            "erasers": 0,
+            "magic_wands": 0
+          }
+        }
+      }
+    ]
+  }
+}
