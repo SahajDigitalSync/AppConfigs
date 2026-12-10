@@ -1,1 +1,281 @@
-{}
+{
+  "schema_version": 1,
+  "update_config": {
+    "latest_version": "1.0.0",
+    "min_required_version": "1.0.0",
+    "store_url_android": "https://play.google.com/store/apps/details?id=com.yogi.emoji.battery.icon.status.bar.widget.customize.cute.sticker.kawaii.charging.animation.theme.mascot.buddy.pastel.live",
+    "update_notes": [
+      "12 new winter styles",
+      "Smoother bar on more phones",
+      "Bug fixes and speed-ups"
+    ],
+    "sheet_title": "Update available",
+    "sheet_subtitle": "A cuter version is here! Grab the update for new styles and fixes."
+  },
+  "maintenance": {
+    "enabled": false,
+    "until_text": "10:00",
+    "message": "We're adding new styles. Explore will be back soon.",
+    "sheet_title": "Back soon",
+    "sheet_subtitle": "We're adding new styles. Explore will be back soon."
+  },
+  "app_urls": {
+    "privacy_policy": "https://yogitech.online/privacy-policy",
+    "terms_of_service": "https://yogitech.online/privacy-policy",
+    "share_app_android": "https://play.google.com/store/apps/details?id=com.yogi.emoji.battery.icon.status.bar.widget.customize.cute.sticker.kawaii.charging.animation.theme.mascot.buddy.pastel.live",
+    "support_email": "yogipersonalisationapps@gmail.com"
+  },
+  "catalog": {
+    "new_badge_days": 7
+  },
+  "feature_config": {
+    "show_island_tab": true,
+    "popular_searches": [
+      "Winter",
+      "Cat",
+      "Night",
+      "Bunny",
+      "Minimal",
+      "Love"
+    ],
+    "hide_suggestions": [
+      "com.phonepe.app",
+      "com.google.android.apps.nbu.paisa.user",
+      "net.one97.paytm",
+      "in.org.npci.upiapp",
+      "com.sbi.lotusintouch",
+      "com.csam.icici.bank.imobile",
+      "com.snapwork.hdfc",
+      "com.axis.mobile"
+    ]
+  },
+  "review_config": {
+    "min_applies_before_prompt": 1,
+    "favorite_delay_seconds": 5
+  },
+  "subscription_config": {
+    "enabled": true,
+    "plans": [
+      {
+        "id": "yearly",
+        "product_id": "emojibar_sub_yearly",
+        "title": "Yearly",
+        "note": "Best value, billed yearly",
+        "fallback_price": "[PRICE]",
+        "badge": "Best value",
+        "order": 1,
+        "default": true,
+        "duration_days": 365
+      },
+      {
+        "id": "monthly",
+        "product_id": "emojibar_sub_monthly",
+        "title": "Monthly",
+        "note": "Cancel anytime",
+        "fallback_price": "[PRICE]",
+        "badge": null,
+        "order": 2,
+        "default": false,
+        "duration_days": 30
+      },
+      {
+        "id": "lifetime",
+        "product_id": "emojibar_lifetime",
+        "title": "Lifetime",
+        "note": "Pay once, yours forever",
+        "fallback_price": "[PRICE]",
+        "badge": null,
+        "order": 3,
+        "default": false,
+        "duration_days": 0
+      }
+    ]
+  },
+  "ads_config": {
+    "show_ads": true,
+    "show_ads_android": true,
+    "use_test_ids": true,
+    "grant_reward_on_ad_unavailable": true,
+    "network_config": {
+      "active_network": "admob"
+    },
+    "network_keys": {
+      "admob": {
+        "android": {
+          "app_id": "ca-app-pub-3940256099942544~3347511713",
+          "banner": "ca-app-pub-3940256099942544/9214589741",
+          "interstitial": "ca-app-pub-3940256099942544/1033173712",
+          "rewarded": "ca-app-pub-3940256099942544/5224354917",
+          "native": "ca-app-pub-3940256099942544/2247696110",
+          "app_open": "ca-app-pub-3940256099942544/9257395921"
+        }
+      }
+    },
+    "global": {
+      "min_full_screen_gap_s": 180,
+      "max_full_screen_per_session": 4,
+      "max_full_screen_per_day": 12,
+      "no_ads_after_reward_min": 10
+    },
+    "placements": {
+      "explore_screen": {
+        "enabled": true,
+        "banner": {
+          "enabled": true,
+          "toggle_duration": 60
+        },
+        "native_ad": {
+          "enabled": true,
+          "interval": 4
+        }
+      },
+      "search_screen": {
+        "enabled": true,
+        "banner": {
+          "enabled": false,
+          "toggle_duration": 60
+        },
+        "native_ad": {
+          "enabled": true,
+          "interval": 6
+        }
+      },
+      "my_stuff_screen": {
+        "enabled": true,
+        "banner": {
+          "enabled": true,
+          "toggle_duration": 60
+        },
+        "native_ad": {
+          "enabled": true,
+          "interval": 4
+        }
+      },
+      "item_sheet": {
+        "enabled": true,
+        "banner": {
+          "enabled": false,
+          "toggle_duration": 30
+        },
+        "native_ad": {
+          "enabled": true
+        }
+      },
+      "customize_screen": {
+        "enabled": true,
+        "banner": {
+          "enabled": false,
+          "toggle_duration": 30
+        },
+        "native_ad": {
+          "enabled": false
+        }
+      },
+      "mix_match_screen": {
+        "enabled": true,
+        "banner": {
+          "enabled": false,
+          "toggle_duration": 30
+        },
+        "native_ad": {
+          "enabled": false
+        }
+      },
+      "settings_screen": {
+        "enabled": true,
+        "banner": {
+          "enabled": false,
+          "toggle_duration": 60
+        },
+        "native_ad": {
+          "enabled": false
+        }
+      },
+      "exit_sheet": {
+        "enabled": true,
+        "banner": {
+          "enabled": false,
+          "toggle_duration": 0
+        },
+        "native_ad": {
+          "enabled": true
+        }
+      },
+      "apply_ad": {
+        "enabled": true,
+        "normal": {
+          "enabled": true,
+          "show_interstitial": true,
+          "show_rewarded": false,
+          "frequency": 2
+        },
+        "premium": {
+          "enabled": true,
+          "show_interstitial": false,
+          "show_rewarded": true,
+          "frequency": 1
+        },
+        "premium_dialog": {
+          "enabled": true,
+          "allow_ads_unlock": true,
+          "allow_buy_premium": true,
+          "ads_to_unlock": 1,
+          "unlock_hours": 24,
+          "max_per_day": 5,
+          "sheet_title": "Unlock this style",
+          "sheet_subtitle": "Watch a short ad to use it free for 24 hours, or get Plus to keep every style."
+        }
+      },
+      "save_ad": {
+        "enabled": true,
+        "normal": {
+          "enabled": true,
+          "show_interstitial": true,
+          "show_rewarded": false,
+          "frequency": 2
+        },
+        "premium": {
+          "enabled": true,
+          "show_interstitial": false,
+          "show_rewarded": true,
+          "frequency": 1
+        },
+        "premium_dialog": {
+          "enabled": true,
+          "allow_ads_unlock": true,
+          "allow_buy_premium": true,
+          "ads_to_unlock": 1,
+          "unlock_hours": 24,
+          "max_per_day": 5,
+          "sheet_title": "Unlock to save",
+          "sheet_subtitle": "Watch a short ad to save it free for 24 hours, or get Plus for every style."
+        }
+      },
+      "navigation_ad": {
+        "enabled": false,
+        "show_interstitial": true,
+        "show_rewarded": false,
+        "frequency": 4
+      },
+      "app_open_ad": {
+        "enabled": true,
+        "show_on_cold_start": false,
+        "show_on_resume": true,
+        "cold_gap_h": 4,
+        "resume_gap_min": 30,
+        "skip_first_launch": true
+      },
+      "ad_free_reward": {
+        "enabled": true,
+        "minutes": 60,
+        "max_per_day": 3,
+        "sheet_title": "Take a break from ads",
+        "sheet_subtitle": "Watch one short ad and enjoy no ads for 60 minutes."
+      }
+    }
+  },
+  "exit_config": {
+    "sheet_title": "Leaving already?",
+    "sheet_subtitle": "Your bar stays on after you close the app."
+  }
+}
