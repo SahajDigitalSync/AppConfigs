@@ -18,14 +18,14 @@
     "show_ads_ios": false,
     "ad_ids": {
       "android": {
-        "banner": "",
-        "interstitial": "",
-        "rewarded": ""
+        "banner": "ca-app-pub-4084542861235087/4582732392",
+        "interstitial": "ca-app-pub-4084542861235087/5857506809",
+        "rewarded": "ca-app-pub-4084542861235087/1918261794"
       },
       "ios": {
-        "banner": "",
-        "interstitial": "",
-        "rewarded": ""
+        "banner": "ca-app-pub-4084542861235087/3913869745",
+        "interstitial": "ca-app-pub-4084542861235087/4059988219",
+        "rewarded": "ca-app-pub-4084542861235087/2169864035"
       }
     },
     "placements": {
@@ -75,7 +75,7 @@
       }
     }
   },
-  "admob_publisher_id": "",
+  "admob_publisher_id": "pub-4084542861235087",
   "power_ups": {
     "hint": {
       "star_cost": 0,
