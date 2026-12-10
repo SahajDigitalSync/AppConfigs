@@ -92,7 +92,7 @@
     ]
   },
   "ads_config": {
-    "show_ads": false,
+    "show_ads": true,
     "show_ads_android": true,
     "use_test_ids": true,
     "apply_ads": {
@@ -361,6 +361,5 @@
   "exit_config": {
     "sheet_title": "Leaving already?",
     "sheet_subtitle": "Your bar stays on after you close the app."
-  },
-  "_note": "Bundled copy (used before the first download or offline). The live file configs/emoji_status_bar_cute_battery.json has the same schema; ads stay OFF here until the live file turns them on."
+  }
 }
