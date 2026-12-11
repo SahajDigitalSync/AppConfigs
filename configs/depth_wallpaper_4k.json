@@ -48,7 +48,7 @@
       },
       "six_months": {
         "android": {
-          "enabled": true,
+          "enabled": false,
           "order": 3,
           "is_default_selected": false,
           "product_id": "depthx_sub_6months",
@@ -63,7 +63,7 @@
       },
       "three_months": {
         "android": {
-          "enabled": true,
+          "enabled": false,
           "order": 4,
           "is_default_selected": false,
           "product_id": "depthx_sub_3months",
@@ -93,7 +93,7 @@
       },
       "weekly": {
         "android": {
-          "enabled": true,
+          "enabled": false,
           "order": 6,
           "is_default_selected": false,
           "product_id": "depthx_sub_weekly",
