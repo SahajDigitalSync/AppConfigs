@@ -16,19 +16,36 @@
     "show_subscriptions_android": true,
     "require_login_before_purchase": true,
     "plans": {
+      "lifetime_spatial": {
+        "android": {
+          "enabled": true,
+          "order": 0,
+          "is_default_selected": true,
+          "product_id": "depthx_lifetime_spatial",
+          "base_plan_id": "lifetime-spatial-base",
+          "title": "Lifetime Spatial Access",
+          "subtitle": "Pay once • Keep Pro and Spatial forever",
+          "badge": "CHRISTMAS OFFER",
+          "discount_percent": 85,
+          "original_price": "$99.99",
+          "fallback_price": "$14.99",
+          "includes_spatial": true
+        }
+      },
       "lifetime": {
         "android": {
           "enabled": true,
           "order": 1,
-          "is_default_selected": true,
+          "is_default_selected": false,
           "product_id": "depthx_lifetime",
           "base_plan_id": "lifetime-base",
           "title": "Lifetime Access",
           "subtitle": "Pay once • Keep Pro forever",
-          "badge": "BEST VALUE",
+          "badge": null,
           "discount_percent": 85,
           "original_price": "$99.99",
-          "fallback_price": "$14.99"
+          "fallback_price": "$14.99",
+          "includes_spatial": false
         }
       },
       "yearly": {
@@ -43,7 +60,8 @@
           "badge": "POPULAR",
           "discount_percent": 75,
           "original_price": "$19.99",
-          "fallback_price": "$4.99"
+          "fallback_price": "$4.99",
+          "includes_spatial": false
         }
       },
       "six_months": {
@@ -58,7 +76,8 @@
           "badge": null,
           "discount_percent": 60,
           "original_price": "$11.99",
-          "fallback_price": "$3.99"
+          "fallback_price": "$3.99",
+          "includes_spatial": false
         }
       },
       "three_months": {
@@ -73,7 +92,8 @@
           "badge": null,
           "discount_percent": 40,
           "original_price": "$5.99",
-          "fallback_price": "$2.99"
+          "fallback_price": "$2.99",
+          "includes_spatial": false
         }
       },
       "monthly": {
@@ -88,7 +108,8 @@
           "badge": null,
           "discount_percent": 0,
           "original_price": null,
-          "fallback_price": "$1.99"
+          "fallback_price": "$1.99",
+          "includes_spatial": false
         }
       },
       "weekly": {
@@ -103,7 +124,8 @@
           "badge": null,
           "discount_percent": 0,
           "original_price": null,
-          "fallback_price": "$0.99"
+          "fallback_price": "$0.99",
+          "includes_spatial": false
         }
       }
     }
