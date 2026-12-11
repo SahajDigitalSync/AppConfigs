@@ -22,7 +22,7 @@
           "order": 0,
           "is_default_selected": true,
           "product_id": "depthx_lifetime_spatial",
-          "base_plan_id": "lifetime-spatial-base",
+          "base_plan_id": "depthx-lifetime-spatial",
           "title": "Lifetime Spatial Access",
           "subtitle": "Pay once • Keep Pro and Spatial forever",
           "badge": "CHRISTMAS OFFER",
