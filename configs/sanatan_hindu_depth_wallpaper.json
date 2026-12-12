@@ -364,16 +364,5 @@
         "Lord Hanuman"
       ]
     }
-  },
-  "_remove_after_migration": "TEMPORARY: the keys below (show_spatial, show_custom_wallpaper, show_coupon_offer_banner, coupon_offer_banner_title, coupon_offer_banner_body, coupon_offer_banner) are read only by app builds released before feature_config. Delete them, and this note, once nearly all users are on a build that reads feature_config.",
-  "show_spatial": false,
-  "show_custom_wallpaper": false,
-  "show_coupon_offer_banner": false,
-  "coupon_offer_banner_title": "Diwali Offer",
-  "coupon_offer_banner_body": "This Diwali Get Divine Darshan With Movable 3D God Wallpapers!",
-  "coupon_offer_banner": {
-    "enabled": true,
-    "title": "Premium Parallax Wallpapers",
-    "body": "Claim Free 3D Spatial Effect "
   }
 }
