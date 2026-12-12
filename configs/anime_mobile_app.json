@@ -270,6 +270,23 @@
               "show_rewarded": true,
               "show_interstitial": false
             }
+          },
+          "spatial_apply_dialog": {
+            "enabled": true,
+            "sheet_title": "Spatial 3D wallpaper",
+            "sheet_subtitle": "",
+            "buy_premium": {
+              "enabled": true
+            },
+            "watch_ad": {
+              "enabled": false,
+              "ads_to_unlock": 3,
+              "show_rewarded": true,
+              "show_interstitial": false
+            },
+            "set_normal": {
+              "enabled": true
+            }
           }
         },
         "editor_sheet": {
