@@ -313,7 +313,7 @@
           }
         },
         "spatial_toggle": {
-          "enabled": true,
+          "enabled": false,
           "show_interstitial": false,
           "show_rewarded": true,
           "frequency": 1
