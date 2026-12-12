@@ -411,8 +411,5 @@
         "Animal Kingdom"
       ]
     }
-  },
-  "_remove_after_migration": "TEMPORARY: the keys below (show_spatial, show_custom_wallpaper) are read only by app builds released before feature_config. Delete them, and this note, once nearly all users are on a build that reads feature_config.",
-  "show_spatial": false,
-  "show_custom_wallpaper": false
+  }
 }
