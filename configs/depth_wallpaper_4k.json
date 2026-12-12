@@ -18,7 +18,7 @@
     "plans": {
       "lifetime_spatial": {
         "android": {
-          "enabled": true,
+          "enabled": false,
           "order": 0,
           "is_default_selected": true,
           "product_id": "depthx_lifetime_spatial",
