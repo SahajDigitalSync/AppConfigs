@@ -1,7 +1,7 @@
 {
   "update_config": {
-    "latest_version": "1.2.8",
-    "min_required_version": "1.2.8",
+    "latest_version": "1.4.1",
+    "min_required_version": "1.4.1",
     "store_url_android": "https://play.google.com/store/apps/details?id=com.yogi.depth.wallpaper",
     "update_message": "Exciting new depth wallpapers and styles available!"
   },
@@ -18,7 +18,7 @@
     "plans": {
       "lifetime_spatial": {
         "android": {
-          "enabled": false,
+          "enabled": true,
           "order": 0,
           "is_default_selected": true,
           "product_id": "depthx_lifetime_spatial",
@@ -328,7 +328,7 @@
   },
   "feature_config": {
     "visibility": {
-      "show_spatial": false,
+      "show_spatial": true,
       "show_custom_wallpaper": false
     },
     "offer": {
