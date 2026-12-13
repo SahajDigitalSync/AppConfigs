@@ -6,11 +6,14 @@
     "store_url_ios": "",
     "update_message": ""
   },
-  "app_urls": {
-    "privacy_policy": "axiallabs.tech/privacy-policy",
+  "app_config": {
+    "privacy_policy": "",
     "share_app_android": "",
     "share_app_ios": "",
-    "support_email": ""
+    "support_email": "",
+    "test_codes": {
+      "unlock_level": "4821"
+    }
   },
   "ads_config": {
     "show_ads": false,
