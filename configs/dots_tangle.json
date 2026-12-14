@@ -33,51 +33,43 @@
     },
     "placements": {
       "home_banner": {
+        "type": "banner",
         "enabled": true
       },
       "gameplay_banner": {
-        "enabled": true,
-        "toggle_duration": 0
+        "type": "banner",
+        "enabled": true
       },
       "level_complete": {
+        "type": "interstitial",
         "enabled": true,
-        "show_interstitial": true,
-        "show_rewarded": false,
-        "frequency": 1,
-        "toggle_duration": "1"
+        "frequency": 1
       },
       "game_over_continue": {
-        "enabled": true,
-        "show_interstitial": false,
-        "show_rewarded": true,
-        "frequency": "2"
+        "type": "rewarded",
+        "enabled": true
       },
       "back_to_home": {
+        "type": "interstitial",
         "enabled": true,
-        "show_interstitial": true,
-        "show_rewarded": false
+        "frequency": 1
       },
       "level_select": {
+        "type": "interstitial",
         "enabled": false,
-        "show_interstitial": false,
-        "show_rewarded": false
+        "frequency": 1
       },
       "hint": {
-        "enabled": true,
-        "show_interstitial": false,
-        "show_rewarded": true,
-        "frequency": "1"
+        "type": "rewarded",
+        "enabled": true
       },
       "erase": {
-        "enabled": false,
-        "show_interstitial": false,
-        "show_rewarded": false
+        "type": "rewarded",
+        "enabled": false
       },
       "magic_wand": {
-        "enabled": false,
-        "show_interstitial": false,
-        "show_rewarded": false,
-        "arrow_count": 0
+        "type": "rewarded",
+        "enabled": false
       }
     }
   },
