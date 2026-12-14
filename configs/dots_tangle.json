@@ -33,26 +33,28 @@
     },
     "placements": {
       "home_banner": {
-        "enabled": false
+        "enabled": true
       },
       "gameplay_banner": {
-        "enabled": false,
+        "enabled": true,
         "toggle_duration": 0
       },
       "level_complete": {
-        "enabled": false,
-        "show_interstitial": false,
+        "enabled": true,
+        "show_interstitial": true,
         "show_rewarded": false,
-        "frequency": 0
+        "frequency": 1,
+        "toggle_duration": "1"
       },
       "game_over_continue": {
-        "enabled": false,
+        "enabled": true,
         "show_interstitial": false,
-        "show_rewarded": false
+        "show_rewarded": true,
+        "frequency": "2"
       },
       "back_to_home": {
-        "enabled": false,
-        "show_interstitial": false,
+        "enabled": true,
+        "show_interstitial": true,
         "show_rewarded": false
       },
       "level_select": {
@@ -61,9 +63,10 @@
         "show_rewarded": false
       },
       "hint": {
-        "enabled": false,
+        "enabled": true,
         "show_interstitial": false,
-        "show_rewarded": false
+        "show_rewarded": true,
+        "frequency": "1"
       },
       "erase": {
         "enabled": false,
