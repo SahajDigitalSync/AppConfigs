@@ -12,7 +12,7 @@
     "share_app_ios": "",
     "support_email": "",
     "test_codes": {
-      "unlock_level": ""
+      "unlock_level": "4821"
     }
   },
   "ads_config": {
@@ -21,14 +21,14 @@
     "show_ads_ios": false,
     "ad_ids": {
       "android": {
-        "banner": "",
-        "interstitial": "",
-        "rewarded": ""
+        "banner": "ca-app-pub-4084542861235087/8926219359",
+        "interstitial": "ca-app-pub-4084542861235087/8503372510",
+        "rewarded": "ca-app-pub-4084542861235087/8698813636"
       },
       "ios": {
-        "banner": "",
-        "interstitial": "",
-        "rewarded": ""
+        "banner": "ca-app-pub-4084542861235087/3913869745",
+        "interstitial": "ca-app-pub-4084542861235087/4059988219",
+        "rewarded": "ca-app-pub-4084542861235087/2169864035"
       }
     },
     "placements": {
@@ -78,7 +78,7 @@
       }
     }
   },
-  "admob_publisher_id": "",
+  "admob_publisher_id": "pub-4084542861235087",
   "power_ups": {
     "hint": {
       "star_cost": 0,
