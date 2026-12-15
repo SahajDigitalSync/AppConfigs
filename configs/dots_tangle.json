@@ -201,6 +201,24 @@
         "wins": 1.5
       }
     ],
+    "continue_price": [
+      {
+        "level": 1,
+        "price": 80
+      },
+      {
+        "level": 40,
+        "price": 120
+      },
+      {
+        "level": 100,
+        "price": 250
+      },
+      {
+        "level": 200,
+        "price": 400
+      }
+    ],
     "continue_steps": [
       1,
       2,
@@ -220,6 +238,11 @@
       75,
       200,
       400
-    ]
+    ],
+    "wallet_plan": true,
+    "wallet_slide_from": 3,
+    "wallet_cap": 5,
+    "capped_line_share": 0.25,
+    "reward_hint_cap": 5
   }
 }
