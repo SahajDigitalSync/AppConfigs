@@ -240,8 +240,8 @@
       400
     ],
     "wallet_plan": true,
-    "wallet_slide_from": 3,
-    "wallet_cap": 5,
+    "wallet_slide_from": 2,
+    "wallet_cap": 3,
     "capped_line_share": 0.25,
     "reward_hint_cap": 5,
     "_level_lines": [
