@@ -154,7 +154,7 @@
       },
       {
         "level": 20,
-        "per_line": 1
+        "per_line": 0.75
       },
       {
         "level": 40,
@@ -186,7 +186,7 @@
     "continue_curve": [
       {
         "level": 1,
-        "wins": 9
+        "wins": 5
       },
       {
         "level": 40,
