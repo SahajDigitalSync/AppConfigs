@@ -19,6 +19,8 @@
     "show_ads": true,
     "show_ads_android": true,
     "show_ads_ios": true,
+    "ad_free_hours": 24,
+    "ad_free_levels": 10,
     "ad_ids": {
       "android": {
         "banner": "ca-app-pub-4084542861235087/8926219359",
@@ -44,6 +46,10 @@
         "type": "interstitial",
         "enabled": true,
         "frequency": 1
+      },
+      "double_bubbles": {
+        "type": "rewarded",
+        "enabled": true
       },
       "game_over_continue": {
         "type": "rewarded",
@@ -137,6 +143,83 @@
           }
         }
       }
+    ]
+  },
+  "economy": {
+    "round_to": 10,
+    "win_per_line": [
+      {
+        "level": 1,
+        "per_line": 1
+      },
+      {
+        "level": 20,
+        "per_line": 1
+      },
+      {
+        "level": 40,
+        "per_line": 0.6
+      },
+      {
+        "level": 100,
+        "per_line": 0.35
+      },
+      {
+        "level": 200,
+        "per_line": 0.2
+      }
+    ],
+    "perfect_bonus": 10,
+    "daily_bonus": 50,
+    "tier_bonus": [
+      0,
+      0,
+      10,
+      25
+    ],
+    "replay_percent": 10,
+    "calm_percent": 10,
+    "ad_multiplier": 2,
+    "ad_videos": 1,
+    "calm_ad_multiplier": 10,
+    "calm_ad_videos": 3,
+    "continue_curve": [
+      {
+        "level": 1,
+        "wins": 9
+      },
+      {
+        "level": 40,
+        "wins": 3
+      },
+      {
+        "level": 100,
+        "wins": 2
+      },
+      {
+        "level": 200,
+        "wins": 1.5
+      }
+    ],
+    "continue_steps": [
+      1,
+      2,
+      3
+    ],
+    "videos_per_heart": [
+      1,
+      1,
+      2,
+      3
+    ],
+    "free_hints": 1,
+    "hint_share": 0.5,
+    "daily_unlock_cost": 100,
+    "trophy_rewards": [
+      25,
+      75,
+      200,
+      400
     ]
   }
 }
