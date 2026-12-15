@@ -2,8 +2,8 @@
   "update_config": {
     "latest_version": "",
     "min_required_version": "",
-    "store_url_android": "",
-    "store_url_ios": "",
+    "store_url_android": "https://play.google.com/store/apps/details?id=com.axiallabs.line.tangle.rope.art.twist.puzzle.away.brain.game",
+    "store_url_ios": "https://apps.apple.com/app/id6845007056",
     "update_message": ""
   },
   "app_config": {
