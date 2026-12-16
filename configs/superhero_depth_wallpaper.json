@@ -332,6 +332,60 @@
       "show_spatial": false,
       "show_custom_wallpaper": false
     },
+    "spatial_event": {
+      "enabled": false,
+      "opens_at": "2026-12-18T18:00:00+05:30",
+      "gift_claim_until": "2026-12-25T23:59:59+05:30",
+      "gift_wallpaper_ids": [
+        "originals/pinterest_1b0547a0715e3fcc711d41a0eca457bc.jpeg",
+        "originals/pinterest_3a8d570c9372652994cd825bea354503.jpeg",
+        "originals/pinterest_8ddb787950d7e1981d38b6dcb729f2e2.jpeg",
+        "originals/pinterest_31a03137618d20ee51bc9e816867ff4f.png",
+        "originals/pinterest_33e1c5e49c03b6a1731dcc84822b2d9e.jpeg",
+        "originals/pinterest_78018efb8de28672e56005d4348e4f1f.jpeg",
+        "originals/pinterest_161d4e646b3e7fe32d07a530668ee58f.jpeg",
+        "originals/pinterest_031e28ac33067581d0e248ef2ca6546f.jpeg",
+        "originals/pinterest_6d29017a573b11df8fc2471c29678958.jpeg",
+        "originals/pinterest_63c89a02dcec1122276e83d7b95f40ef.jpeg",
+        "originals/pinterest_c1c3fbb192b0cdbaa1353b80907174bb.jpeg",
+        "originals/pinterest_ffafaa3e2bd79cad3149476d217a3b53.jpeg",
+        "originals/pinterest_b52958114d1a7855b0870482705dc9c3.jpeg",
+        "originals/pinterest_49930afbd006bb121ccbe81cfcd77b8d.jpeg",
+        "originals/pinterest_1d021e06a057bce4d59f417a60d49ff3.jpeg"
+      ],
+      "slots": [
+        {
+          "enabled": true,
+          "id": "superhero-spatial-section-1",
+          "name": "First Strike",
+          "places": 10
+        },
+        {
+          "enabled": true,
+          "id": "superhero-spatial-section-2",
+          "name": "Vanguard",
+          "places": 40
+        },
+        {
+          "enabled": true,
+          "id": "superhero-spatial-section-3",
+          "name": "Alliance",
+          "places": 100
+        },
+        {
+          "enabled": true,
+          "id": "superhero-spatial-section-4",
+          "name": "Resistance",
+          "places": 150
+        },
+        {
+          "enabled": true,
+          "id": "superhero-spatial-section-5",
+          "name": "Last Stand",
+          "places": 200
+        }
+      ]
+    },
     "offer": {
       "enabled": true,
       "banner": {
