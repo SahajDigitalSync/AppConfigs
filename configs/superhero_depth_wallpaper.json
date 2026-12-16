@@ -333,7 +333,7 @@
       "show_custom_wallpaper": false
     },
     "spatial_event": {
-      "enabled": false,
+      "enabled": true,
       "opens_at": "2026-12-18T18:00:00+05:30",
       "gift_claim_until": "2026-12-25T23:59:59+05:30",
       "gift_wallpaper_ids": [
