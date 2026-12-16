@@ -27,8 +27,8 @@
           "subtitle": "Pay once • Keep Pro and Spatial forever",
           "badge": "CHRISTMAS OFFER",
           "discount_percent": 85,
-          "original_price": "$99.99",
-          "fallback_price": "$14.99",
+          "original_price": "$40.00",
+          "fallback_price": "$19.99",
           "includes_spatial": true
         }
       },
