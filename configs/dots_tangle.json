@@ -181,6 +181,7 @@
     "calm_percent": 10,
     "ad_multiplier": 2,
     "ad_videos": 1,
+    "reward_2x_videos": 1,
     "calm_ad_multiplier": 10,
     "calm_ad_videos": 3,
     "continue_curve": [
@@ -232,6 +233,7 @@
     ],
     "free_hints": 1,
     "hint_share": 0.5,
+    "hint_videos": 1,
     "daily_unlock_cost": 100,
     "trophy_rewards": [
       25,
