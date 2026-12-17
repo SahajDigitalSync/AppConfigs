@@ -29,7 +29,9 @@
           "discount_percent": 85,
           "original_price": "$99.99",
           "fallback_price": "$14.99",
-          "includes_spatial": false
+          "includes_spatial": false,
+          "offer_enabled": false,
+          "offer_id": ""
         }
       },
       "yearly": {
@@ -45,7 +47,9 @@
           "discount_percent": 75,
           "original_price": "$19.99",
           "fallback_price": "$4.99",
-          "includes_spatial": false
+          "includes_spatial": false,
+          "offer_enabled": false,
+          "offer_id": ""
         }
       },
       "six_months": {
@@ -61,7 +65,9 @@
           "discount_percent": 60,
           "original_price": "$11.99",
           "fallback_price": "$3.99",
-          "includes_spatial": false
+          "includes_spatial": false,
+          "offer_enabled": false,
+          "offer_id": ""
         }
       },
       "three_months": {
@@ -77,7 +83,9 @@
           "discount_percent": 40,
           "original_price": "$5.99",
           "fallback_price": "$2.99",
-          "includes_spatial": false
+          "includes_spatial": false,
+          "offer_enabled": false,
+          "offer_id": ""
         }
       },
       "monthly": {
@@ -93,7 +101,9 @@
           "discount_percent": 0,
           "original_price": null,
           "fallback_price": "$1.99",
-          "includes_spatial": false
+          "includes_spatial": false,
+          "offer_enabled": false,
+          "offer_id": ""
         }
       },
       "weekly": {
@@ -109,7 +119,9 @@
           "discount_percent": 0,
           "original_price": null,
           "fallback_price": "$0.99",
-          "includes_spatial": false
+          "includes_spatial": false,
+          "offer_enabled": false,
+          "offer_id": ""
         }
       }
     }
