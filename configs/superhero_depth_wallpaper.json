@@ -21,9 +21,53 @@
     "show_subscriptions_android": true,
     "require_login_before_purchase": true,
     "plans": {
+      "lifetime_spatial": {
+        "android": {
+          "enabled": false,
+          "event_enabled": true,
+          "event_plan": "lifetime_spatial",
+          "order": 0,
+          "is_default_selected": false,
+          "product_id": "superhero_spatial_lifetime",
+          "base_plan_id": null,
+          "title": "Lifetime Pro + Spatial 3D",
+          "subtitle": "Pay once • Pro and Spatial 3D forever",
+          "badge": null,
+          "discount_percent": 0,
+          "original_price": null,
+          "fallback_price": "₹1,999",
+          "includes_spatial": true,
+          "offer_enabled": false,
+          "offer_id": ""
+        }
+      },
+      "spatial_year": {
+        "android": {
+          "enabled": false,
+          "event_enabled": true,
+          "event_plan": "spatial_year",
+          "order": 0,
+          "is_default_selected": false,
+          "product_id": "superhero_spatial_pro_sub_yearly",
+          "base_plan_id": "yearly",
+          "title": "Spatial Year",
+          "subtitle": "Pro and Spatial 3D • Billed yearly",
+          "badge": null,
+          "discount_percent": 0,
+          "original_price": null,
+          "fallback_price": "₹1,500",
+          "includes_spatial": true,
+          "offer_enabled": true,
+          "offer_id": "superhero-spatial-yearly-free-trial-3day",
+          "pro_offer_enabled": true,
+          "pro_offer_id": "superhero-spatial-pro-member-upgrade"
+        }
+      },
       "lifetime": {
         "android": {
           "enabled": true,
+          "event_enabled": true,
+          "event_plan": "pro_lifetime",
           "order": 1,
           "is_default_selected": true,
           "product_id": "superhero_lifetime",
@@ -34,7 +78,9 @@
           "discount_percent": 85,
           "original_price": "$99.99",
           "fallback_price": "$14.99",
-          "includes_spatial": false
+          "includes_spatial": false,
+          "offer_enabled": false,
+          "offer_id": ""
         }
       },
       "yearly": {
@@ -50,7 +96,9 @@
           "discount_percent": 75,
           "original_price": "$19.99",
           "fallback_price": "$4.99",
-          "includes_spatial": false
+          "includes_spatial": false,
+          "offer_enabled": false,
+          "offer_id": ""
         }
       },
       "six_months": {
@@ -66,7 +114,9 @@
           "discount_percent": 60,
           "original_price": "$11.99",
           "fallback_price": "$3.99",
-          "includes_spatial": false
+          "includes_spatial": false,
+          "offer_enabled": false,
+          "offer_id": ""
         }
       },
       "three_months": {
@@ -82,7 +132,9 @@
           "discount_percent": 40,
           "original_price": "$5.99",
           "fallback_price": "$2.99",
-          "includes_spatial": false
+          "includes_spatial": false,
+          "offer_enabled": false,
+          "offer_id": ""
         }
       },
       "monthly": {
@@ -98,7 +150,9 @@
           "discount_percent": 0,
           "original_price": null,
           "fallback_price": "$1.99",
-          "includes_spatial": false
+          "includes_spatial": false,
+          "offer_enabled": false,
+          "offer_id": ""
         }
       },
       "weekly": {
@@ -114,7 +168,9 @@
           "discount_percent": 0,
           "original_price": null,
           "fallback_price": "$0.99",
-          "includes_spatial": false
+          "includes_spatial": false,
+          "offer_enabled": false,
+          "offer_id": ""
         }
       }
     }
