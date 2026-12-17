@@ -334,7 +334,7 @@
     },
     "spatial_event": {
       "enabled": true,
-      "opens_at": "2026-12-18T18:00:00+05:30",
+      "opens_at": "2026-12-18T11:59:00+05:30",
       "gift_claim_until": "2026-12-25T23:59:59+05:30",
       "gift_wallpaper_ids": [
         "originals/pinterest_1b0547a0715e3fcc711d41a0eca457bc.jpeg",
