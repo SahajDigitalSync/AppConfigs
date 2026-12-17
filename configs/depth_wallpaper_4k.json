@@ -331,6 +331,9 @@
       "show_spatial": true,
       "show_custom_wallpaper": false
     },
+    "onboarding": {
+      "wallpaper_id": "originals/pinterest_cc7cb6feb5954aad66342b75a8b4defc.jpeg"
+    },
     "offer": {
       "enabled": false,
       "style": "spatial",
