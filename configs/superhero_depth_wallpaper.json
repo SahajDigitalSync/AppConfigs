@@ -17,7 +17,7 @@
     "support_email": "yogipersonalisationapps@gmail.com"
   },
   "subscription_config": {
-    "enabled": false,
+    "enabled": true,
     "show_subscriptions_android": false,
     "require_login_before_purchase": true,
     "plans": {
