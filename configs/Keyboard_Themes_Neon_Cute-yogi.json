@@ -1,9 +1,11 @@
 {
   "update_config": {
-    "latest_version": "",
-    "min_required_version": "",
-    "store_url_android": "",
-    "update_message": ""
+    "update_config": {
+      "latest_version": "1.1.1",
+      "min_required_version": "1.1.1",
+      "store_url_android": "https://play.google.com/store/apps/details?id=com.yogi.keyboard.themes.neon.cute.fonts.emoji.led.rgb.photo.custom.stylish.diy.maker.sound.effects.aesthetic.kawaii.love",
+      "update_message": "New keyboard themes, cuter fonts and a smoother keyboard are here! Update now to get the latest look."
+    }
   },
   "maintenance_config": {
     "enabled": false,
