@@ -331,7 +331,7 @@
   },
   "feature_config": {
     "visibility": {
-      "show_spatial": true,
+      "show_spatial": false,
       "show_custom_wallpaper": false
     },
     "offer": {
