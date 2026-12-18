@@ -108,7 +108,7 @@
       },
       "monthly": {
         "android": {
-          "enabled": true,
+          "enabled": false,
           "order": 5,
           "is_default_selected": false,
           "product_id": "depthx_sub_monthly",
