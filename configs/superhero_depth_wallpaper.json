@@ -37,7 +37,7 @@
           "original_price": null,
           "fallback_price": "₹1,999",
           "includes_spatial": true,
-          "offer_enabled": false,
+          "offer_enabled": true,
           "offer_id": ""
         }
       },
