@@ -315,9 +315,12 @@
         },
         "spatial_toggle": {
           "enabled": true,
-          "show_interstitial": false,
-          "show_rewarded": true,
-          "frequency": 1
+          "show_rewarded": false,
+          "show_interstitial": true,
+          "frequency": 1,
+          "ads_to_unlock": 1,
+          "sheet_title": "Preview in Spatial 3D",
+          "sheet_subtitle": "Preview this wallpaper in Spatial 3D for free by watching ads. Setting it as your wallpaper in 3D requires Spatial Premium."
         }
       },
       "app_open_ad": {
