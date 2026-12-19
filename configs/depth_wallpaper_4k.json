@@ -352,11 +352,17 @@
       "wallpaper_id": "originals/pinterest_cc7cb6feb5954aad66342b75a8b4defc.jpeg"
     },
     "offer": {
-      "enabled": false,
-      "style": "spatial",
+      "enabled": true,
+      "style": "sale",
       "banner": {
-        "title": "Spatial 3D wallpapers",
-        "body": "Tilt your phone and watch it move"
+        "title": "Christmas Sale",
+        "body": "Get Pro for less until 1 Jan",
+        "theme": "christmas",
+        "tag": "SALE",
+        "button": "Get the sale",
+        "phone_wallpaper_ids": [
+          "originals/pinterest_592f6fa6fad8a715f3c1c5b0d109ac59.jpeg"
+        ]
       },
       "preview": {
         "wallpaper_ids": [
