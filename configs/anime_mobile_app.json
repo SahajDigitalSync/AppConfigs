@@ -5,6 +5,12 @@
     "store_url_android": "https://play.google.com/store/apps/details?id=com.yogi.anime.depth.wallpaper",
     "update_message": "Exciting new 3D Anime depth wallpapers and styles available!"
   },
+  "maintenance_config": {
+    "enabled": false,
+    "title": "We're improving things for you",
+    "message": "Some features, like unlocking wallpapers with ads, may not work properly right now. Our team is already working on it and a fix is coming very soon. Thank you for your patience, and sorry for the trouble!",
+    "button_text": "Come back later"
+  },
   "app_urls": {
     "privacy_policy": "https://yogitech.online/privacy-policy",
     "terms_of_service": "https://yogitech.online/privacy-policy",
