@@ -394,6 +394,7 @@
     },
     "spatial_event": {
       "enabled": true,
+      "founding_on": true,
       "opens_at": "2026-12-18T11:59:00+05:30",
       "gift_claim_until": "2026-12-25T23:59:59+05:30",
       "gift_wallpaper_ids": [
