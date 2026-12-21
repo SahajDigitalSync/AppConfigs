@@ -42,7 +42,7 @@
       },
       "yearly_spatial": {
         "android": {
-          "enabled": true,
+          "enabled": false,
           "order": 1,
           "is_default_selected": false,
           "product_id": "depthx_sub_yearly_spatial",
