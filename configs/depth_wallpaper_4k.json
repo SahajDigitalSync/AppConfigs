@@ -40,6 +40,24 @@
           "offer_id": "depth-spatial-pro-lifetime"
         }
       },
+      "yearly_spatial": {
+        "android": {
+          "enabled": true,
+          "order": 1,
+          "is_default_selected": false,
+          "product_id": "depthx_sub_yearly_spatial",
+          "base_plan_id": "yearly-spatial-base",
+          "title": "1 Year Spatial Access",
+          "subtitle": "Spatial 3D for a full year • Cancel anytime",
+          "badge": "NEW",
+          "discount_percent": 0,
+          "original_price": null,
+          "fallback_price": null,
+          "includes_spatial": true,
+          "offer_enabled": true,
+          "offer_id": "yearly-spatial-trial"
+        }
+      },
       "monthly_spatial": {
         "android": {
           "enabled": true,
