@@ -43,7 +43,7 @@
       "monthly_spatial": {
         "android": {
           "enabled": true,
-          "order": 3,
+          "order": 2,
           "is_default_selected": false,
           "product_id": "depthx_sub_monthly_spatial",
           "base_plan_id": "monthly-spatial-base",
@@ -60,7 +60,7 @@
       },
       "lifetime": {
         "android": {
-          "enabled": true,
+          "enabled": false,
           "order": 1,
           "is_default_selected": false,
           "product_id": "depthx_lifetime",
@@ -78,7 +78,7 @@
       },
       "yearly": {
         "android": {
-          "enabled": true,
+          "enabled": false,
           "order": 2,
           "is_default_selected": false,
           "product_id": "depthx_sub_yearly",
