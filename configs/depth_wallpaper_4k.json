@@ -42,7 +42,7 @@
       },
       "monthly_spatial": {
         "android": {
-          "enabled": false,
+          "enabled": true,
           "order": 3,
           "is_default_selected": false,
           "product_id": "depthx_sub_monthly_spatial",
