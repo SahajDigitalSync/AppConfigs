@@ -40,6 +40,24 @@
           "offer_id": "depth-spatial-pro-lifetime"
         }
       },
+      "monthly_spatial": {
+        "android": {
+          "enabled": false,
+          "order": 3,
+          "is_default_selected": false,
+          "product_id": "depthx_sub_monthly_spatial",
+          "base_plan_id": "monthly-spatial-base",
+          "title": "1 Month Spatial Access",
+          "subtitle": "Intro price for the first month • Cancel anytime",
+          "badge": "TRY SPATIAL",
+          "discount_percent": 0,
+          "original_price": null,
+          "fallback_price": null,
+          "includes_spatial": true,
+          "offer_enabled": true,
+          "offer_id": "monthly-spatial-intro"
+        }
+      },
       "lifetime": {
         "android": {
           "enabled": true,
