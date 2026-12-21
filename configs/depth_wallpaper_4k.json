@@ -391,6 +391,18 @@
       "show_spatial": true,
       "show_custom_wallpaper": false
     },
+    "loader": {
+      "wallpaper_ids": [
+        "originals/pinterest_fefb3ec9afb207acbc5a6b5fbe7c8318.jpeg",
+        "originals/pinterest_71559699fa293330512e73ace751590c.jpeg",
+        "originals/pinterest_b632b9aed1a5a4cbd5ccebdb915f218a.jpeg",
+        "originals/pinterest_0fc1adf8a7c25991252e0d84df2a43b6.jpeg",
+        "originals/pinterest_5e41025e05d301a4f95e25e0d403648b.jpeg",
+        "originals/pinterest_205aaf8f0d7ee4786a0ffb76da11a792.jpeg",
+        "originals/pinterest_1dec8a13ef2b8680e0f837dcf771a6dd.jpeg",
+        "originals/pinterest_b4fea8afbd13e8bab436bfba152fed3d.jpeg"
+      ]
+    },
     "onboarding": {
       "wall_wallpaper_ids": [
         "originals/pinterest_59d31e85bf606ad4851958c560c9000b.jpeg",
