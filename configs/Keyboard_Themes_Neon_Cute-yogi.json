@@ -4,5 +4,57 @@
     "min_required_version": "1.1.9",
     "store_url_android": "https://play.google.com/store/apps/details?id=com.yogi.keyboard.themes.neon.cute.fonts.emoji.led.rgb.photo.custom.stylish.diy.maker.sound.effects.aesthetic.kawaii.love",
     "update_message": "A new version of Keyly is ready with new keyboard themes, cuter fonts and a smoother keyboard. Your themes and settings stay safe."
+  },
+  "maintenance": {
+    "enabled": false,
+    "message": "We’re making Keyly better for you and will be back shortly. Your keyboard keeps working, and your themes and settings are safe. Thank you for your patience."
+  },
+  "app_urls": {
+    "privacy_policy": "https://yogitech.online/privacy-policy",
+    "terms_of_service": "https://yogitech.online/terms",
+    "support_email": "yogipersonalisationapps@gmail.com"
+  },
+  "ads_config": {
+    "show_ads": true,
+    "show_ads_android": true,
+    "network_config": {
+      "active_network": "admob",
+      "enable_fallback": true,
+      "fallback_order": [
+        "admob"
+      ]
+    },
+    "network_keys": {
+      "admob": {
+        "android": {
+          "app_id": "ca-app-pub-3940256099942544~3347511713",
+          "banner": "ca-app-pub-3940256099942544/2014213617",
+          "interstitial": "ca-app-pub-3940256099942544/1033173712",
+          "rewarded": "ca-app-pub-3940256099942544/5224354917",
+          "native": "ca-app-pub-3940256099942544/2247696110",
+          "app_open": "ca-app-pub-3940256099942544/9257395921"
+        }
+      }
+    },
+    "placements": {
+      "open_theme_ad": {
+        "enabled": true,
+        "show_interstitial": true,
+        "show_rewarded": false,
+        "frequency": 1
+      },
+      "explore_screen": {
+        "enabled": true,
+        "banner": {
+          "enabled": true,
+          "collapsible": true,
+          "toggle_duration": 10
+        },
+        "native_ad": {
+          "enabled": true,
+          "interval": 2
+        }
+      }
+    }
   }
 }
