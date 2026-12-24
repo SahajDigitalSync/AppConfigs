@@ -132,6 +132,45 @@
       }
     },
     "placements": {
+      "bottom_navbar": {
+        "enabled": true,
+        "banner": {
+          "enabled": true,
+          "collapsible": true,
+          "toggle_duration": 10
+        }
+      },
+      "explore_screen": {
+        "enabled": true,
+        "native_ad": {
+          "enabled": true,
+          "interval": 2
+        }
+      },
+      "mine_screen": {
+        "enabled": true,
+        "created": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true,
+            "interval": 2
+          }
+        },
+        "recent": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true,
+            "interval": 2
+          }
+        },
+        "favourites": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true,
+            "interval": 2
+          }
+        }
+      },
       "open_theme_ad": {
         "enabled": true,
         "normal": {
@@ -153,6 +192,9 @@
       },
       "theme_detail_screen": {
         "enabled": true,
+        "native_ad": {
+          "enabled": true
+        },
         "apply_theme_ad": {
           "enabled": true,
           "normal": {
@@ -171,18 +213,6 @@
             "ads_to_unlock": 2,
             "show_buy_premium": true
           }
-        }
-      },
-      "explore_screen": {
-        "enabled": true,
-        "banner": {
-          "enabled": true,
-          "collapsible": true,
-          "toggle_duration": 10
-        },
-        "native_ad": {
-          "enabled": true,
-          "interval": 2
         }
       }
     }
