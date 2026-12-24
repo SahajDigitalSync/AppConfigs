@@ -142,6 +142,7 @@
         "banner": {
           "enabled": true,
           "collapsible": true,
+          "toggle_enabled": true,
           "toggle_duration": 20
         }
       },
@@ -163,6 +164,14 @@
           "show_buy_premium": true
         },
         "art_ad": {
+          "enabled": true,
+          "show_interstitial": false,
+          "show_rewarded": true,
+          "frequency": 1,
+          "ads_to_unlock": 1,
+          "show_buy_premium": true
+        },
+        "keys_ad": {
           "enabled": true,
           "show_interstitial": false,
           "show_rewarded": true,
@@ -351,6 +360,93 @@
         "enabled": true,
         "native_ad": {
           "enabled": true
+        }
+      },
+      "dialogs": {
+        "enabled": true,
+        "turn_on_keyboard": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "update_available": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "update_required": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "maintenance": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "delete_keyboards": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "leave_without_saving": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "clear_learned_words": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "typing_letters_sheet": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "effect_sheet": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "sound_sheet": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "font_sheet": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "light_sheet": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "rename_keyboard_sheet": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "no_internet": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
         }
       }
     }
