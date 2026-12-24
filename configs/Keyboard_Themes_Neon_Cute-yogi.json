@@ -141,7 +141,7 @@
         "enabled": true,
         "banner": {
           "enabled": true,
-          "collapsible": true,
+          "collapsible": false,
           "toggle_enabled": true,
           "toggle_duration": 20
         }
