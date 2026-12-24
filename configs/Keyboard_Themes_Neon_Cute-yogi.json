@@ -132,6 +132,11 @@
       }
     },
     "placements": {
+      "app_open_ad": {
+        "enabled": true,
+        "show_on_cold_start": true,
+        "show_on_resume": true
+      },
       "bottom_navbar": {
         "enabled": true,
         "banner": {
@@ -145,6 +150,57 @@
         "native_ad": {
           "enabled": true,
           "interval": 2
+        }
+      },
+      "create_screen": {
+        "enabled": true,
+        "save_ad": {
+          "enabled": true,
+          "show_interstitial": false,
+          "show_rewarded": true,
+          "frequency": 1,
+          "ads_to_unlock": 1,
+          "show_buy_premium": true
+        },
+        "art_ad": {
+          "enabled": true,
+          "show_interstitial": false,
+          "show_rewarded": true,
+          "frequency": 1,
+          "ads_to_unlock": 1,
+          "show_buy_premium": true
+        },
+        "effect_ad": {
+          "enabled": true,
+          "show_interstitial": false,
+          "show_rewarded": true,
+          "frequency": 1,
+          "ads_to_unlock": 1,
+          "show_buy_premium": true
+        },
+        "sound_ad": {
+          "enabled": true,
+          "show_interstitial": false,
+          "show_rewarded": true,
+          "frequency": 1,
+          "ads_to_unlock": 1,
+          "show_buy_premium": true
+        },
+        "font_ad": {
+          "enabled": true,
+          "show_interstitial": false,
+          "show_rewarded": true,
+          "frequency": 1,
+          "ads_to_unlock": 1,
+          "show_buy_premium": true
+        },
+        "light_ad": {
+          "enabled": true,
+          "show_interstitial": false,
+          "show_rewarded": true,
+          "frequency": 1,
+          "ads_to_unlock": 1,
+          "show_buy_premium": true
         }
       },
       "mine_screen": {
@@ -186,7 +242,7 @@
           "show_interstitial": false,
           "show_rewarded": true,
           "frequency": 1,
-          "ads_to_unlock": 2,
+          "ads_to_unlock": 1,
           "show_buy_premium": true
         }
       },
@@ -210,9 +266,91 @@
             "show_interstitial": false,
             "show_rewarded": true,
             "frequency": 1,
-            "ads_to_unlock": 2,
+            "ads_to_unlock": 1,
             "show_buy_premium": true
           }
+        },
+        "effect_ad": {
+          "enabled": true,
+          "normal": {
+            "enabled": true,
+            "show_interstitial": true,
+            "show_rewarded": false,
+            "frequency": 1,
+            "ads_to_unlock": 1,
+            "show_buy_premium": true
+          },
+          "premium": {
+            "enabled": true,
+            "show_interstitial": false,
+            "show_rewarded": true,
+            "frequency": 1,
+            "ads_to_unlock": 1,
+            "show_buy_premium": true
+          }
+        },
+        "sound_ad": {
+          "enabled": true,
+          "normal": {
+            "enabled": true,
+            "show_interstitial": true,
+            "show_rewarded": false,
+            "frequency": 1,
+            "ads_to_unlock": 1,
+            "show_buy_premium": true
+          },
+          "premium": {
+            "enabled": true,
+            "show_interstitial": false,
+            "show_rewarded": true,
+            "frequency": 1,
+            "ads_to_unlock": 1,
+            "show_buy_premium": true
+          }
+        },
+        "font_ad": {
+          "enabled": true,
+          "normal": {
+            "enabled": true,
+            "show_interstitial": true,
+            "show_rewarded": false,
+            "frequency": 1,
+            "ads_to_unlock": 1,
+            "show_buy_premium": true
+          },
+          "premium": {
+            "enabled": true,
+            "show_interstitial": false,
+            "show_rewarded": true,
+            "frequency": 1,
+            "ads_to_unlock": 1,
+            "show_buy_premium": true
+          }
+        },
+        "light_ad": {
+          "enabled": true,
+          "normal": {
+            "enabled": true,
+            "show_interstitial": true,
+            "show_rewarded": false,
+            "frequency": 1,
+            "ads_to_unlock": 1,
+            "show_buy_premium": true
+          },
+          "premium": {
+            "enabled": true,
+            "show_interstitial": false,
+            "show_rewarded": true,
+            "frequency": 1,
+            "ads_to_unlock": 1,
+            "show_buy_premium": true
+          }
+        }
+      },
+      "exit_sheet": {
+        "enabled": true,
+        "native_ad": {
+          "enabled": true
         }
       }
     }
