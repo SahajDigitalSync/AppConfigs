@@ -3,11 +3,14 @@
     "latest_version": "1.1.9",
     "min_required_version": "1.1.9",
     "store_url_android": "https://play.google.com/store/apps/details?id=com.yogi.keyboard.themes.neon.cute.fonts.emoji.led.rgb.photo.custom.stylish.diy.maker.sound.effects.aesthetic.kawaii.love",
-    "update_message": "A new version of Keyly is ready with new keyboard themes, cuter fonts and a smoother keyboard. Your themes and settings stay safe."
+    "update_message": "A new version is ready with new keyboard themes, cuter fonts and a smoother keyboard. Your themes and settings stay safe."
   },
   "maintenance": {
     "enabled": false,
-    "message": "We’re making Keyly better for you and will be back shortly. Your keyboard keeps working, and your themes and settings are safe. Thank you for your patience."
+    "title": "Getting even better",
+    "message": "We’re making a few improvements and will be back very soon. Your keyboard still works, and all your themes and settings are safe. Thank you for your patience!",
+    "button_text": "Come back later",
+    "retry_text": "Try again"
   },
   "app_urls": {
     "privacy_policy": "https://yogitech.online/privacy-policy",
