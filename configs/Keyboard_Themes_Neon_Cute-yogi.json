@@ -17,6 +17,98 @@
     "terms_of_service": "https://yogitech.online/terms",
     "support_email": "yogipersonalisationapps@gmail.com"
   },
+  "subscription_config": {
+    "enabled": true,
+    "show_subscriptions_android": true,
+    "plans": {
+      "yearly": {
+        "android": {
+          "enabled": true,
+          "order": 1,
+          "is_default_selected": true,
+          "product_id": "keyboard_pro_yearly",
+          "base_plan_id": "yearly-base",
+          "title": "Yearly",
+          "subtitle": "Free trial first • Billed once a year",
+          "badge": "BEST VALUE",
+          "discount_percent": 58,
+          "original_price": "$23.88",
+          "fallback_price": "$9.99",
+          "offer_enabled": true,
+          "offer_id": "yearly-free-trial"
+        }
+      },
+      "monthly": {
+        "android": {
+          "enabled": true,
+          "order": 2,
+          "is_default_selected": false,
+          "product_id": "keyboard_pro_monthly",
+          "base_plan_id": "monthly-base",
+          "title": "Monthly",
+          "subtitle": "Billed monthly • Cancel anytime",
+          "fallback_price": "$1.99",
+          "offer_enabled": false
+        }
+      },
+      "lifetime": {
+        "android": {
+          "enabled": true,
+          "order": 3,
+          "is_default_selected": false,
+          "product_id": "keyboard_pro_lifetime",
+          "base_plan_id": "lifetime-base",
+          "title": "Lifetime",
+          "subtitle": "Pay once • Keep Pro forever",
+          "fallback_price": "$19.99",
+          "offer_enabled": false
+        }
+      },
+      "six_months": {
+        "android": {
+          "enabled": false,
+          "order": 4,
+          "is_default_selected": false,
+          "product_id": "keyboard_pro_6months",
+          "base_plan_id": "6months-base",
+          "title": "6 Months",
+          "subtitle": "Billed every 6 months • Cancel anytime",
+          "discount_percent": 33,
+          "original_price": "$11.94",
+          "fallback_price": "$7.99",
+          "offer_enabled": false
+        }
+      },
+      "three_months": {
+        "android": {
+          "enabled": false,
+          "order": 5,
+          "is_default_selected": false,
+          "product_id": "keyboard_pro_3months",
+          "base_plan_id": "3months-base",
+          "title": "3 Months",
+          "subtitle": "Billed every 3 months • Cancel anytime",
+          "discount_percent": 16,
+          "original_price": "$5.97",
+          "fallback_price": "$4.99",
+          "offer_enabled": false
+        }
+      },
+      "weekly": {
+        "android": {
+          "enabled": false,
+          "order": 6,
+          "is_default_selected": false,
+          "product_id": "keyboard_pro_weekly",
+          "base_plan_id": "weekly-base",
+          "title": "Weekly",
+          "subtitle": "Billed weekly • Cancel anytime",
+          "fallback_price": "$0.99",
+          "offer_enabled": false
+        }
+      }
+    }
+  },
   "ads_config": {
     "show_ads": true,
     "show_ads_android": true,
@@ -42,9 +134,44 @@
     "placements": {
       "open_theme_ad": {
         "enabled": true,
-        "show_interstitial": true,
-        "show_rewarded": false,
-        "frequency": 1
+        "normal": {
+          "enabled": true,
+          "show_interstitial": true,
+          "show_rewarded": false,
+          "frequency": 1,
+          "ads_to_unlock": 1,
+          "show_buy_premium": true
+        },
+        "premium": {
+          "enabled": true,
+          "show_interstitial": false,
+          "show_rewarded": true,
+          "frequency": 1,
+          "ads_to_unlock": 2,
+          "show_buy_premium": true
+        }
+      },
+      "theme_detail_screen": {
+        "enabled": true,
+        "apply_theme_ad": {
+          "enabled": true,
+          "normal": {
+            "enabled": true,
+            "show_interstitial": true,
+            "show_rewarded": false,
+            "frequency": 2,
+            "ads_to_unlock": 1,
+            "show_buy_premium": true
+          },
+          "premium": {
+            "enabled": true,
+            "show_interstitial": false,
+            "show_rewarded": true,
+            "frequency": 1,
+            "ads_to_unlock": 2,
+            "show_buy_premium": true
+          }
+        }
       },
       "explore_screen": {
         "enabled": true,
