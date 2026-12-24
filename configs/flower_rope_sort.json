@@ -1,0 +1,192 @@
+{
+  "update_config": {
+    "latest_version": "",
+    "min_required_version": "",
+    "store_url_android": "",
+    "store_url_ios": "",
+    "update_message": ""
+  },
+  "app_config": {
+    "privacy_policy": "",
+    "share_app_android": "",
+    "share_app_ios": "",
+    "support_email": "",
+    "test_codes": {
+      "unlock_level": ""
+    }
+  },
+  "ads_config": {
+    "show_ads": false,
+    "show_ads_android": false,
+    "show_ads_ios": false,
+    "ad_free_hours": 0,
+    "ad_free_levels": 0,
+    "ad_ids": {
+      "android": {
+        "banner": "",
+        "interstitial": "",
+        "rewarded": ""
+      },
+      "ios": {
+        "banner": "",
+        "interstitial": "",
+        "rewarded": ""
+      }
+    },
+    "placements": {
+      "home_banner": {
+        "type": "",
+        "enabled": false
+      },
+      "gameplay_banner": {
+        "type": "",
+        "enabled": false
+      },
+      "level_complete": {
+        "type": "",
+        "enabled": false,
+        "frequency": 0
+      },
+      "double_bubbles": {
+        "type": "",
+        "enabled": false
+      },
+      "game_over_continue": {
+        "type": "",
+        "enabled": false
+      },
+      "back_to_home": {
+        "type": "",
+        "enabled": false,
+        "frequency": 0
+      },
+      "level_select": {
+        "type": "",
+        "enabled": false,
+        "frequency": 0
+      },
+      "hint": {
+        "type": "",
+        "enabled": false
+      },
+      "erase": {
+        "type": "",
+        "enabled": false
+      },
+      "magic_wand": {
+        "type": "",
+        "enabled": false
+      }
+    }
+  },
+  "admob_publisher_id": "",
+  "power_ups": {
+    "hint": {
+      "star_cost": 0,
+      "ads_required": 0,
+      "uses_per_reward": 0
+    },
+    "erase": {
+      "star_cost": 0,
+      "ads_required": 0,
+      "uses_per_reward": 0
+    },
+    "magic_wand": {
+      "star_cost": 0,
+      "ads_required": 0,
+      "uses_per_reward": 0
+    }
+  },
+  "iap_config": {
+    "enabled": false,
+    "show_iap_android": false,
+    "show_iap_ios": false,
+    "plans": [
+      {
+        "id": "",
+        "enabled": false,
+        "product_type": "",
+        "android": {
+          "enabled": false,
+          "order": 0,
+          "product_id": "",
+          "purchase_option_id": "",
+          "tag": "",
+          "title": "",
+          "subtitle": "",
+          "badge": "",
+          "discount_percent": 0,
+          "fallback_price": "",
+          "rewards": {
+            "remove_ads": false,
+            "coins": 0,
+            "hints": 0,
+            "erasers": 0,
+            "magic_wands": 0
+          }
+        },
+        "ios": {
+          "enabled": false,
+          "order": 0,
+          "product_id": "",
+          "title": "",
+          "subtitle": "",
+          "badge": "",
+          "discount_percent": 0,
+          "fallback_price": "",
+          "rewards": {
+            "remove_ads": false,
+            "coins": 0,
+            "hints": 0,
+            "erasers": 0,
+            "magic_wands": 0
+          }
+        }
+      }
+    ]
+  },
+  "economy": {
+    "round_to": 0,
+    "win_per_line": [
+      {
+        "level": 0,
+        "per_line": 0
+      }
+    ],
+    "perfect_bonus": 0,
+    "daily_bonus": 0,
+    "tier_bonus": [],
+    "replay_percent": 0,
+    "calm_percent": 0,
+    "ad_multiplier": 0,
+    "ad_videos": 0,
+    "reward_2x_videos": 0,
+    "calm_ad_multiplier": 0,
+    "calm_ad_videos": 0,
+    "continue_curve": [
+      {
+        "level": 0,
+        "wins": 0
+      }
+    ],
+    "continue_price": [
+      {
+        "level": 0,
+        "price": 0
+      }
+    ],
+    "continue_steps": [],
+    "videos_per_heart": [],
+    "free_hints": 0,
+    "hint_share": 0,
+    "hint_videos": 0,
+    "daily_unlock_cost": 0,
+    "trophy_rewards": [],
+    "wallet_plan": false,
+    "wallet_slide_from": 0,
+    "wallet_cap": 0,
+    "capped_line_share": 0,
+    "reward_hint_cap": 0,
+    "_level_lines": []
+  }
+}
