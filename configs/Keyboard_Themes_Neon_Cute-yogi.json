@@ -1,16 +1,25 @@
 {
   "update_config": {
-    "latest_version": "1.1.9",
-    "min_required_version": "1.1.9",
-    "store_url_android": "https://play.google.com/store/apps/details?id=com.yogi.keyboard.themes.neon.cute.fonts.emoji.led.rgb.photo.custom.stylish.diy.maker.sound.effects.aesthetic.kawaii.love",
-    "update_message": "A new version is ready with new keyboard themes, cuter fonts and a smoother keyboard. Your themes and settings stay safe."
+    "android": {
+      "latest_version": "1.1.9",
+      "min_required_version": "1.1.9",
+      "store_url": "https://play.google.com/store/apps/details?id=com.yogi.keyboard.themes.neon.cute.fonts.emoji.led.rgb.photo.custom.stylish.diy.maker.sound.effects.aesthetic.kawaii.love",
+      "update_message": "A new version is ready with new keyboard themes, cuter fonts and a smoother keyboard. Your themes and settings stay safe."
+    },
+    "ios": {
+      "latest_version": "1.2.7",
+      "min_required_version": "1.2.7",
+      "store_url": "https://apps.apple.com/app/id6852689544",
+      "update_message": "A new version is ready with new keyboard themes, cuter fonts and a smoother keyboard. Your themes and settings stay safe."
+    }
   },
   "maintenance": {
-    "enabled": false,
     "title": "Getting even better",
     "message": "We’re making a few improvements and will be back very soon. Your keyboard still works, and all your themes and settings are safe. Thank you for your patience!",
     "button_text": "Come back later",
-    "retry_text": "Try again"
+    "retry_text": "Try again",
+    "enabled_android": false,
+    "enabled_ios": false
   },
   "app_urls": {
     "privacy_policy": "https://yogitech.online/privacy-policy",
@@ -18,8 +27,7 @@
     "support_email": "yogipersonalisationapps@gmail.com"
   },
   "subscription_config": {
-    "enabled": false,
-    "show_subscriptions_android": true,
+    "show_subscriptions_android": false,
     "plans": {
       "yearly": {
         "android": {
@@ -36,6 +44,19 @@
           "fallback_price": "$9.99",
           "offer_enabled": true,
           "offer_id": "yearly-free-trial"
+        },
+        "ios": {
+          "enabled": true,
+          "order": 1,
+          "is_default_selected": true,
+          "product_id": "keyboard_pro_yearly",
+          "title": "Yearly",
+          "subtitle": "Free trial first • Billed once a year",
+          "badge": "BEST VALUE",
+          "discount_percent": 58,
+          "original_price": "$23.88",
+          "fallback_price": "$9.99",
+          "offer_enabled": true
         }
       },
       "monthly": {
@@ -49,69 +70,23 @@
           "subtitle": "Billed monthly • Cancel anytime",
           "fallback_price": "$1.99",
           "offer_enabled": false
-        }
-      },
-      "lifetime": {
-        "android": {
+        },
+        "ios": {
           "enabled": true,
-          "order": 3,
+          "order": 2,
           "is_default_selected": false,
-          "product_id": "keyboard_pro_lifetime",
-          "base_plan_id": "lifetime-base",
-          "title": "Lifetime",
-          "subtitle": "Pay once • Keep Pro forever",
-          "fallback_price": "$19.99",
-          "offer_enabled": false
-        }
-      },
-      "six_months": {
-        "android": {
-          "enabled": false,
-          "order": 4,
-          "is_default_selected": false,
-          "product_id": "keyboard_pro_6months",
-          "base_plan_id": "6months-base",
-          "title": "6 Months",
-          "subtitle": "Billed every 6 months • Cancel anytime",
-          "discount_percent": 33,
-          "original_price": "$11.94",
-          "fallback_price": "$7.99",
-          "offer_enabled": false
-        }
-      },
-      "three_months": {
-        "android": {
-          "enabled": false,
-          "order": 5,
-          "is_default_selected": false,
-          "product_id": "keyboard_pro_3months",
-          "base_plan_id": "3months-base",
-          "title": "3 Months",
-          "subtitle": "Billed every 3 months • Cancel anytime",
-          "discount_percent": 16,
-          "original_price": "$5.97",
-          "fallback_price": "$4.99",
-          "offer_enabled": false
-        }
-      },
-      "weekly": {
-        "android": {
-          "enabled": false,
-          "order": 6,
-          "is_default_selected": false,
-          "product_id": "keyboard_pro_weekly",
-          "base_plan_id": "weekly-base",
-          "title": "Weekly",
-          "subtitle": "Billed weekly • Cancel anytime",
-          "fallback_price": "$0.99",
+          "product_id": "keyboard_pro_monthly",
+          "title": "Monthly",
+          "subtitle": "Billed monthly • Cancel anytime",
+          "fallback_price": "$1.99",
           "offer_enabled": false
         }
       }
-    }
+    },
+    "show_subscriptions_ios": false
   },
   "ads_config": {
-    "show_ads": false,
-    "show_ads_android": true,
+    "show_ads_android": false,
     "network_config": {
       "active_network": "admob",
       "enable_fallback": true,
@@ -128,6 +103,14 @@
           "rewarded": "ca-app-pub-3940256099942544/5224354917",
           "native": "ca-app-pub-3940256099942544/2247696110",
           "app_open": "ca-app-pub-3940256099942544/9257395921"
+        },
+        "ios": {
+          "app_id": "ca-app-pub-3940256099942544~1458002511",
+          "banner": "ca-app-pub-3940256099942544/2435281174",
+          "interstitial": "ca-app-pub-3940256099942544/4411468910",
+          "rewarded": "ca-app-pub-3940256099942544/1712485313",
+          "native": "ca-app-pub-3940256099942544/3986624511",
+          "app_open": "ca-app-pub-3940256099942544/5575463023"
         }
       }
     },
@@ -271,6 +254,14 @@
             "show_buy_premium": true
           },
           "premium": {
+            "enabled": true,
+            "show_interstitial": false,
+            "show_rewarded": true,
+            "frequency": 1,
+            "ads_to_unlock": 1,
+            "show_buy_premium": true
+          },
+          "signature": {
             "enabled": true,
             "show_interstitial": false,
             "show_rewarded": true,
@@ -449,6 +440,7 @@
           }
         }
       }
-    }
+    },
+    "show_ads_ios": false
   }
 }
