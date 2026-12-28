@@ -1,7 +1,7 @@
 {
   "update_config": {
-    "latest_version": "0.0.1",
-    "min_required_version": "0.0.1",
+    "latest_version": "1.1.1",
+    "min_required_version": "1.1.1",
     "store_url_android": "https://play.google.com/store/games",
     "store_url_ios": "https://apps.apple.com/us/iphone/games",
     "update_message": "New levels and features available!"
