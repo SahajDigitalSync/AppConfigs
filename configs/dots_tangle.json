@@ -7,10 +7,10 @@
     "update_message": ""
   },
   "app_config": {
-    "privacy_policy": "",
+    "privacy_policy": "https://www.axiallabs.tech/privacy-policy",
     "share_app_android": "",
     "share_app_ios": "",
-    "support_email": "",
+    "support_email": "labs.axial@gmail.com",
     "test_codes": {
       "unlock_level": "4821"
     }
