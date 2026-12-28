@@ -4,9 +4,16 @@
     "ad_ids": {
       "android": {
         "admob": {
-          "banner": "ca-app-pub-4084542861235087/6343941593",
-          "interstitial": "ca-app-pub-4084542861235087/5550181789",
-          "rewarded": "ca-app-pub-4084542861235087/9851729735"
+          "banner": "ca-app-pub-4084542861235087/9491495445",
+          "interstitial": "ca-app-pub-4084542861235087/1149970999",
+          "rewarded": "ca-app-pub-4084542861235087/7904604116"
+        }
+      },
+      "ios": {
+        "admob": {
+          "banner": "ca-app-pub-4084542861235087/5743822121",
+          "interstitial": "ca-app-pub-4084542861235087/2463052663",
+          "rewarded": "ca-app-pub-4084542861235087/4877463017"
         }
       }
     },
@@ -41,7 +48,7 @@
   "update_config": {
     "latest_version": "0.0.2",
     "min_required_version": "0.0.0",
-    "store_url_android": "https://play.google.com/store/apps/details?id=com.axiallabs.zip_number_puzzle_3d.sequence_number_flow_cube_puzzle"
+    "store_url_android": "https://play.google.com/store/apps/details?id=com.axiallabs.zip.number.puzzle3d.sequence.number.flow.cube.puzzle"
   },
   "app_urls": {
     "privacy_policy": "https://www.axiallabs.tech/privacy-policy",
