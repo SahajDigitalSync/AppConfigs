@@ -1,0 +1,62 @@
+{
+  "ad_config": {
+    "show_ads": false,
+    "ad_ids": {
+      "android": {
+        "admob": {
+          "banner": "",
+          "interstitial": "",
+          "rewarded": "",
+          "native_grid": "",
+          "native_labs": ""
+        }
+      },
+      "ios": {
+        "admob": {
+          "banner": "",
+          "interstitial": "",
+          "rewarded": "",
+          "native_grid": "",
+          "native_labs": ""
+        }
+      }
+    },
+    "placements": {
+      "home_screen": {
+        "banner": {
+          "enabled": false
+        }
+      },
+      "cube_lab": {
+        "banner": {
+          "enabled": false
+        }
+      },
+      "level_complete": {
+        "enabled": false,
+        "interval": 0
+      },
+      "hint_button": {
+        "enabled": false
+      },
+      "undo_multistep": {
+        "enabled": false
+      },
+      "unlock_level": {
+        "enabled": false
+      },
+      "level_grid": {
+        "enabled": false,
+        "interval": 0
+      }
+    }
+  },
+  "update_config": {
+    "latest_version": "",
+    "min_required_version": "",
+    "store_url_android": "",
+    "store_url_ios": "",
+    "update_message": ""
+  },
+  "admob_publisher_id": ""
+}
