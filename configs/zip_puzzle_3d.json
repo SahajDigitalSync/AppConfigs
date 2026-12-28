@@ -1,62 +1,83 @@
 {
   "ad_config": {
-    "show_ads": false,
+    "show_ads": true,
     "ad_ids": {
       "android": {
         "admob": {
-          "banner": "",
-          "interstitial": "",
-          "rewarded": "",
-          "native_grid": "",
-          "native_labs": ""
+          "banner": "ca-app-pub-4084542861235087/9491495445",
+          "interstitial": "ca-app-pub-4084542861235087/1149970999",
+          "rewarded": "ca-app-pub-4084542861235087/7904604116"
         }
       },
       "ios": {
         "admob": {
-          "banner": "",
-          "interstitial": "",
-          "rewarded": "",
-          "native_grid": "",
-          "native_labs": ""
+          "banner": "ca-app-pub-4084542861235087/5743822121",
+          "interstitial": "ca-app-pub-4084542861235087/2463052663",
+          "rewarded": "ca-app-pub-4084542861235087/4877463017"
         }
       }
     },
     "placements": {
-      "home_screen": {
-        "banner": {
-          "enabled": false
-        }
-      },
-      "cube_lab": {
-        "banner": {
-          "enabled": false
-        }
-      },
       "level_complete": {
-        "enabled": false,
-        "interval": 0
+        "enabled": true,
+        "interval": 2
       },
       "hint_button": {
-        "enabled": false
+        "enabled": true,
+        "reward_count": 3
       },
       "undo_multistep": {
-        "enabled": false
+        "enabled": true,
+        "reward_count": 3
       },
       "unlock_level": {
         "enabled": false
       },
       "level_grid": {
+        "enabled": false
+      },
+      "gameplay_banner": {
+        "enabled": true
+      },
+      "app_open": {
         "enabled": false,
-        "interval": 0
+        "min_background_seconds": 10
       }
-    }
+    },
+    "ad_free_hours": 24
   },
   "update_config": {
-    "latest_version": "",
-    "min_required_version": "",
-    "store_url_android": "",
-    "store_url_ios": "",
-    "update_message": ""
+    "latest_version": "0.0.2",
+    "min_required_version": "0.0.0",
+    "store_url_android": "https://play.google.com/store/apps/details?id=com.axiallabs.zip.number.puzzle3d.sequence.number.flow.cube.puzzle"
   },
-  "admob_publisher_id": ""
+  "rate": {
+    "enabled": true,
+    "min_levels": 5,
+    "gap_days": 30
+  },
+  "economy": {
+    "start_hints": 3,
+    "start_patches": 3,
+    "hint_per_rank": 1,
+    "hint_per_cube": 1,
+    "patch_every_levels": 1
+  },
+  "notifications": {
+    "enabled": true,
+    "default_hour": 19,
+    "comeback_days": [
+      3,
+      7,
+      14,
+      30,
+      60,
+      90
+    ],
+    "ask_gap_days": 7
+  },
+  "app_urls": {
+    "privacy_policy": "https://www.axiallabs.tech/privacy-policy",
+    "support_email": "labs.axial@gmail.com"
+  }
 }
