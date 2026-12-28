@@ -28,6 +28,7 @@
   },
   "subscription_config": {
     "show_subscriptions_android": false,
+    "show_subscriptions_ios": false,
     "plans": {
       "yearly": {
         "android": {
@@ -82,11 +83,13 @@
           "offer_enabled": false
         }
       }
-    },
-    "show_subscriptions_ios": false
+    }
   },
   "ads_config": {
     "show_ads_android": false,
+    "show_ads_ios": false,
+    "real_ads_android": false,
+    "real_ads_ios": false,
     "network_config": {
       "active_network": "admob",
       "enable_fallback": true,
@@ -440,7 +443,6 @@
           }
         }
       }
-    },
-    "show_ads_ios": false
+    }
   }
 }
