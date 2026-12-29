@@ -79,6 +79,60 @@
     "plans": []
   },
   "economy": {
-    "ad_multiplier": 2
+    "ad_multiplier": 2,
+    "win_coins": 50,
+    "hard_win_coins": 100,
+    "chest_coins": 200,
+    "chest_hints": 1,
+    "chest_ropes": 1,
+    "video_coins": 25,
+    "videos_per_day": 3,
+    "stuck_rope_price": 200,
+    "streak_coins": 150,
+    "streak_hints": 1,
+    "daily_gift": [
+      {
+        "coins": 20,
+        "undos": 0,
+        "hints": 0,
+        "ropes": 0
+      },
+      {
+        "coins": 0,
+        "undos": 2,
+        "hints": 0,
+        "ropes": 0
+      },
+      {
+        "coins": 100,
+        "undos": 0,
+        "hints": 0,
+        "ropes": 0
+      },
+      {
+        "coins": 0,
+        "undos": 0,
+        "hints": 2,
+        "ropes": 0
+      },
+      {
+        "coins": 60,
+        "undos": 0,
+        "hints": 0,
+        "ropes": 0
+      },
+      {
+        "coins": 0,
+        "undos": 0,
+        "hints": 0,
+        "ropes": 1
+      },
+      {
+        "coins": 200,
+        "undos": 0,
+        "hints": 0,
+        "ropes": 1
+      }
+    ]
   }
 }
