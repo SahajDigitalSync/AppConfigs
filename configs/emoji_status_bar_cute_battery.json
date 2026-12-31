@@ -95,152 +95,6 @@
     "show_ads": true,
     "show_ads_android": true,
     "use_test_ids": true,
-    "apply_ads": {
-      "explore_bar": {
-        "enabled": true,
-        "normal": {
-          "enabled": true,
-          "ads_to_show": 1,
-          "show_interstitial": false,
-          "show_rewarded": true
-        },
-        "premium": {
-          "enabled": true,
-          "ads_to_show": 2,
-          "show_interstitial": false,
-          "show_rewarded": true,
-          "allow_buy_premium": true,
-          "sheet_title": "Unlock this bar",
-          "sheet_subtitle": "Watch 2 short ads to apply it this time, or get Plus to use every style."
-        }
-      },
-      "explore_battery": {
-        "enabled": true,
-        "normal": {
-          "enabled": true,
-          "ads_to_show": 1,
-          "show_interstitial": false,
-          "show_rewarded": true
-        },
-        "premium": {
-          "enabled": true,
-          "ads_to_show": 2,
-          "show_interstitial": false,
-          "show_rewarded": true,
-          "allow_buy_premium": true,
-          "sheet_title": "Unlock this battery",
-          "sheet_subtitle": "Watch 2 short ads to apply it this time, or get Plus to use every style."
-        }
-      },
-      "explore_character": {
-        "enabled": true,
-        "normal": {
-          "enabled": true,
-          "ads_to_show": 1,
-          "show_interstitial": false,
-          "show_rewarded": true
-        },
-        "premium": {
-          "enabled": true,
-          "ads_to_show": 2,
-          "show_interstitial": false,
-          "show_rewarded": true,
-          "allow_buy_premium": true,
-          "sheet_title": "Unlock this character",
-          "sheet_subtitle": "Watch 2 short ads to apply it this time, or get Plus to use every style."
-        }
-      },
-      "my_stuff_bar": {
-        "enabled": true,
-        "normal": {
-          "enabled": true,
-          "ads_to_show": 1,
-          "show_interstitial": false,
-          "show_rewarded": true
-        },
-        "premium": {
-          "enabled": true,
-          "ads_to_show": 2,
-          "show_interstitial": false,
-          "show_rewarded": true,
-          "allow_buy_premium": true,
-          "sheet_title": "Unlock this bar",
-          "sheet_subtitle": "Watch 2 short ads to apply it this time, or get Plus to use every style."
-        }
-      },
-      "my_stuff_battery": {
-        "enabled": true,
-        "normal": {
-          "enabled": true,
-          "ads_to_show": 1,
-          "show_interstitial": false,
-          "show_rewarded": true
-        },
-        "premium": {
-          "enabled": true,
-          "ads_to_show": 2,
-          "show_interstitial": false,
-          "show_rewarded": true,
-          "allow_buy_premium": true,
-          "sheet_title": "Unlock this battery",
-          "sheet_subtitle": "Watch 2 short ads to apply it this time, or get Plus to use every style."
-        }
-      },
-      "my_stuff_character": {
-        "enabled": true,
-        "normal": {
-          "enabled": true,
-          "ads_to_show": 1,
-          "show_interstitial": false,
-          "show_rewarded": true
-        },
-        "premium": {
-          "enabled": true,
-          "ads_to_show": 2,
-          "show_interstitial": false,
-          "show_rewarded": true,
-          "allow_buy_premium": true,
-          "sheet_title": "Unlock this character",
-          "sheet_subtitle": "Watch 2 short ads to apply it this time, or get Plus to use every style."
-        }
-      },
-      "mix_match": {
-        "enabled": true,
-        "normal": {
-          "enabled": true,
-          "ads_to_show": 1,
-          "show_interstitial": false,
-          "show_rewarded": true
-        },
-        "premium": {
-          "enabled": true,
-          "ads_to_show": 2,
-          "show_interstitial": false,
-          "show_rewarded": true,
-          "allow_buy_premium": true,
-          "sheet_title": "Unlock this look",
-          "sheet_subtitle": "Watch 2 short ads to apply it this time, or get Plus to use every style."
-        }
-      },
-      "customize_save": {
-        "enabled": true,
-        "normal": {
-          "enabled": true,
-          "ads_to_show": 1,
-          "show_interstitial": false,
-          "show_rewarded": true
-        },
-        "premium": {
-          "enabled": true,
-          "ads_to_show": 2,
-          "show_interstitial": false,
-          "show_rewarded": true,
-          "allow_buy_premium": true,
-          "sheet_title": "Unlock to save",
-          "sheet_subtitle": "Watch 2 short ads to save it this time, or get Plus to use every style."
-        }
-      }
-    },
     "network_config": {
       "active_network": "admob"
     },
@@ -346,20 +200,6 @@
           "enabled": true
         }
       },
-      "navigation_ad": {
-        "enabled": false,
-        "show_interstitial": true,
-        "show_rewarded": false,
-        "frequency": 4
-      },
-      "app_open_ad": {
-        "enabled": true,
-        "show_on_cold_start": false,
-        "show_on_resume": true,
-        "cold_gap_h": 4,
-        "resume_gap_min": 30,
-        "skip_first_launch": true
-      },
       "dialogs": {
         "enabled": true,
         "applied": {
@@ -434,6 +274,166 @@
             "enabled": true
           }
         }
+      },
+      "apply_ads": {
+        "explore_bar": {
+          "enabled": true,
+          "normal": {
+            "enabled": true,
+            "ads_to_show": 1,
+            "show_interstitial": false,
+            "show_rewarded": true
+          },
+          "premium": {
+            "enabled": true,
+            "ads_to_show": 2,
+            "show_interstitial": false,
+            "show_rewarded": true,
+            "allow_buy_premium": true,
+            "sheet_title": "Unlock this bar",
+            "sheet_subtitle": "Watch 2 short ads to apply it this time, or get Plus to use every style."
+          }
+        },
+        "explore_battery": {
+          "enabled": true,
+          "normal": {
+            "enabled": true,
+            "ads_to_show": 1,
+            "show_interstitial": false,
+            "show_rewarded": true
+          },
+          "premium": {
+            "enabled": true,
+            "ads_to_show": 2,
+            "show_interstitial": false,
+            "show_rewarded": true,
+            "allow_buy_premium": true,
+            "sheet_title": "Unlock this battery",
+            "sheet_subtitle": "Watch 2 short ads to apply it this time, or get Plus to use every style."
+          }
+        },
+        "explore_character": {
+          "enabled": true,
+          "normal": {
+            "enabled": true,
+            "ads_to_show": 1,
+            "show_interstitial": false,
+            "show_rewarded": true
+          },
+          "premium": {
+            "enabled": true,
+            "ads_to_show": 2,
+            "show_interstitial": false,
+            "show_rewarded": true,
+            "allow_buy_premium": true,
+            "sheet_title": "Unlock this character",
+            "sheet_subtitle": "Watch 2 short ads to apply it this time, or get Plus to use every style."
+          }
+        },
+        "my_stuff_bar": {
+          "enabled": true,
+          "normal": {
+            "enabled": true,
+            "ads_to_show": 1,
+            "show_interstitial": false,
+            "show_rewarded": true
+          },
+          "premium": {
+            "enabled": true,
+            "ads_to_show": 2,
+            "show_interstitial": false,
+            "show_rewarded": true,
+            "allow_buy_premium": true,
+            "sheet_title": "Unlock this bar",
+            "sheet_subtitle": "Watch 2 short ads to apply it this time, or get Plus to use every style."
+          }
+        },
+        "my_stuff_battery": {
+          "enabled": true,
+          "normal": {
+            "enabled": true,
+            "ads_to_show": 1,
+            "show_interstitial": false,
+            "show_rewarded": true
+          },
+          "premium": {
+            "enabled": true,
+            "ads_to_show": 2,
+            "show_interstitial": false,
+            "show_rewarded": true,
+            "allow_buy_premium": true,
+            "sheet_title": "Unlock this battery",
+            "sheet_subtitle": "Watch 2 short ads to apply it this time, or get Plus to use every style."
+          }
+        },
+        "my_stuff_character": {
+          "enabled": true,
+          "normal": {
+            "enabled": true,
+            "ads_to_show": 1,
+            "show_interstitial": false,
+            "show_rewarded": true
+          },
+          "premium": {
+            "enabled": true,
+            "ads_to_show": 2,
+            "show_interstitial": false,
+            "show_rewarded": true,
+            "allow_buy_premium": true,
+            "sheet_title": "Unlock this character",
+            "sheet_subtitle": "Watch 2 short ads to apply it this time, or get Plus to use every style."
+          }
+        },
+        "mix_match": {
+          "enabled": true,
+          "normal": {
+            "enabled": true,
+            "ads_to_show": 1,
+            "show_interstitial": false,
+            "show_rewarded": true
+          },
+          "premium": {
+            "enabled": true,
+            "ads_to_show": 2,
+            "show_interstitial": false,
+            "show_rewarded": true,
+            "allow_buy_premium": true,
+            "sheet_title": "Unlock this look",
+            "sheet_subtitle": "Watch 2 short ads to apply it this time, or get Plus to use every style."
+          }
+        },
+        "customize_save": {
+          "enabled": true,
+          "normal": {
+            "enabled": true,
+            "ads_to_show": 1,
+            "show_interstitial": false,
+            "show_rewarded": true
+          },
+          "premium": {
+            "enabled": true,
+            "ads_to_show": 2,
+            "show_interstitial": false,
+            "show_rewarded": true,
+            "allow_buy_premium": true,
+            "sheet_title": "Unlock to save",
+            "sheet_subtitle": "Watch 2 short ads to save it this time, or get Plus to use every style."
+          }
+        }
+      },
+      "navigation_ad": {
+        "enabled": false,
+        "show_interstitial": true,
+        "show_rewarded": false,
+        "frequency": 4
+      },
+      "app_open_ad": {
+        "enabled": true,
+        "show_on_cold_start": false,
+        "show_on_resume": true,
+        "cold_gap_h": 4,
+        "resume_gap_min": 30,
+        "skip_first_launch": true
       }
     }
   },
