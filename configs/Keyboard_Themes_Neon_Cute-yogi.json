@@ -28,7 +28,7 @@
   },
   "subscription_config": {
     "show_subscriptions_android": false,
-    "show_subscriptions_ios": true,
+    "show_subscriptions_ios": false,
     "plans": {
       "yearly": {
         "android": {
