@@ -68,8 +68,18 @@
           "product_id": "keyboard_pro_lifetime",
           "title": "Lifetime",
           "subtitle": "Pay once • Yours forever",
-          "fallback_price": "₹999",
-          "offer_enabled": false
+          "fallback_price": "₹199",
+          "offer_enabled": false,
+          "offer": {
+            "enabled": false,
+            "badge": "LIMITED OFFER",
+            "original_prices": {
+              "INR": 999,
+              "USD": 9.99,
+              "EUR": 9.99,
+              "AUD": 14.99
+            }
+          }
         }
       }
     }
