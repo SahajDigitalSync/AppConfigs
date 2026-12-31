@@ -45,19 +45,6 @@
           "fallback_price": "$9.99",
           "offer_enabled": true,
           "offer_id": "yearly-free-trial"
-        },
-        "ios": {
-          "enabled": true,
-          "order": 1,
-          "is_default_selected": true,
-          "product_id": "keyboard_pro_yearly",
-          "title": "Yearly",
-          "subtitle": "Free trial first • Billed once a year",
-          "badge": "BEST VALUE",
-          "discount_percent": 58,
-          "original_price": "$23.88",
-          "fallback_price": "$9.99",
-          "offer_enabled": true
         }
       },
       "monthly": {
@@ -71,15 +58,17 @@
           "subtitle": "Billed monthly • Cancel anytime",
           "fallback_price": "$1.99",
           "offer_enabled": false
-        },
+        }
+      },
+      "lifetime": {
         "ios": {
           "enabled": true,
-          "order": 2,
-          "is_default_selected": false,
-          "product_id": "keyboard_pro_monthly",
-          "title": "Monthly",
-          "subtitle": "Billed monthly • Cancel anytime",
-          "fallback_price": "$1.99",
+          "order": 1,
+          "is_default_selected": true,
+          "product_id": "keyboard_pro_lifetime",
+          "title": "Lifetime",
+          "subtitle": "Pay once • Yours forever",
+          "fallback_price": "₹999",
           "offer_enabled": false
         }
       }
