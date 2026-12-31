@@ -261,7 +261,9 @@
         "enabled": true,
         "banner": {
           "enabled": true,
-          "toggle_duration": 60
+          "toggle_duration": 60,
+          "toggle_enabled": true,
+          "collapsible": false
         },
         "native_ad": {
           "enabled": true,
@@ -283,7 +285,9 @@
         "enabled": true,
         "banner": {
           "enabled": true,
-          "toggle_duration": 60
+          "toggle_duration": 60,
+          "toggle_enabled": true,
+          "collapsible": false
         },
         "native_ad": {
           "enabled": true,
@@ -355,6 +359,81 @@
         "cold_gap_h": 4,
         "resume_gap_min": 30,
         "skip_first_launch": true
+      },
+      "dialogs": {
+        "enabled": true,
+        "applied": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "update_available": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "update_required": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "maintenance": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "leave_without_saving": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "reset_customize": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "turn_off_bar": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "service_off": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "pause_sheet": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "paused": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "logout": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        },
+        "delete_account": {
+          "enabled": true,
+          "native_ad": {
+            "enabled": true
+          }
+        }
       }
     }
   },
