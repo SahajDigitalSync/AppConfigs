@@ -8,8 +8,8 @@
   },
   "app_urls": {
     "privacy_policy": "https://www.axiallabs.tech/privacy-policy",
-    "share_app_android": "https://play.google.com/store/games",
-    "share_app_ios": "https://apps.apple.com/us/iphone/games"
+    "share_app_android": "https://play.google.com/store/apps/details?id=com.axiallabs.shikaku",
+    "share_app_ios": "https://apps.apple.com/app/id6791965810"
   },
   "ads_config": {
     "show_ads": true,
