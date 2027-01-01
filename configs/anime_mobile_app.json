@@ -357,14 +357,24 @@
       "showcase_enabled": true,
       "auto_advance_seconds": 5,
       "wall_wallpaper_ids": [
+        "originals/pinterest_0216cac28a54692d963c3b453619e894.jpeg",
+        "originals/pinterest_03b6f456714fa5a977691b64ce6dadc9.jpeg",
+        "originals/pinterest_15da29102f5b292c133bc12552b74c49.jpeg",
         "originals/pinterest_348028ecaaac5928618f05855dd44b75.jpeg",
-        "originals/pinterest_3fa8d5d55b8ccb4a6136fdd46dba203e.jpeg",
-        "originals/pinterest_5e2764e36669930176dfbece071b2926.jpeg"
+        "originals/pinterest_3aaffad56631b27f962ceb5874e6b2b2.jpeg",
+        "originals/pinterest_19f21a79aa16b2944825b88ce59773da.jpeg",
+        "originals/pinterest_3647e2de157c3a5c9fc654fe3d4f1e6f.jpeg",
+        "originals/pinterest_59b0f163d401092113961064795dddec.jpeg",
+        "originals/pinterest_ad8de7247291c90998d5010dee157fdf.jpeg",
+        "originals/pinterest_c659ceacb9aca1052844fae5bd6486f6.jpeg",
+        "originals/pinterest_4c5541f6cc14b91b30165d64d57046a5.jpeg",
+        "originals/pinterest_92c9d4401149c9722445e46eaa44d703.jpeg"
       ],
       "spatial_wallpaper_ids": [
-        "originals/pinterest_3fa8d5d55b8ccb4a6136fdd46dba203e.jpeg"
+        "originals/pinterest_0216cac28a54692d963c3b453619e894.jpeg",
+        "originals/pinterest_03b6f456714fa5a977691b64ce6dadc9.jpeg"
       ],
-      "edit_wallpaper_id": "originals/pinterest_3fa8d5d55b8ccb4a6136fdd46dba203e.jpeg",
+      "edit_wallpaper_id": "originals/pinterest_0216cac28a54692d963c3b453619e894.jpeg",
       "collections": []
     }
   }
