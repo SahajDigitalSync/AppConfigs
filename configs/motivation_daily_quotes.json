@@ -1,0 +1,156 @@
+{
+  "update_config": {
+    "latest_version": "1.3.2",
+    "min_required_version": "1.3.2",
+    "store_url_android": "https://play.google.com/store/apps/details?id=com.quotes.inspirely.app",
+    "store_url_ios": "https://apps.apple.com/in/app/inspirely-daily-quotes/id6776927941",
+    "update_message": "We've added exciting new features!"
+  },
+  "app_info": {
+    "privacy_policy": "https://actual-innovation.com/privacy-policy",
+    "share_message": "Stay inspired every day with Daily Quotes! 🌟",
+    "share_app_android": "https://play.google.com/store/apps/details?id=com.quotes.inspirely.app",
+    "share_app_ios": ""
+  },
+  "ads_config": {
+    "show_ads": true,
+    "show_ads_ios": true,
+    "show_ads_android": true,
+    "ad_ids": {
+      "android": {
+        "banner": "ca-app-pub-9758638529065843/1016552471",
+        "interstitial": "ca-app-pub-9758638529065843/2138062456",
+        "rewarded": "ca-app-pub-9758638529065843/9070302319",
+        "native": "ca-app-pub-9758638529065843/8511899119",
+        "native_image": "ca-app-pub-9758638529065843/8511899119",
+        "native_video": "ca-app-pub-9758638529065843/8511899119",
+        "app_open": "ca-app-pub-9758638529065843/2849356352"
+      },
+      "ios": {
+        "banner": "ca-app-pub-9758638529065843/6961330488",
+        "interstitial": "ca-app-pub-9758638529065843/3285809359",
+        "rewarded": "ca-app-pub-9758638529065843/2816555970",
+        "native": "ca-app-pub-9758638529065843/4335167145",
+        "native_image": "ca-app-pub-9758638529065843/4335167145",
+        "native_video": "ca-app-pub-9758638529065843/4335167145",
+        "app_open": "ca-app-pub-9758638529065843/1761964375"
+      }
+    },
+    "placements": {
+      "share_ad": {
+        "enabled": true,
+        "show_interstitial": false,
+        "show_rewarded": true,
+        "frequency": 2
+      },
+      "save_to_collection": {
+        "enabled": true,
+        "show_rewarded": true,
+        "show_interstitial": false,
+        "frequency": 3
+      },
+      "home_screen": {
+        "enabled": true,
+        "banner": {
+          "enabled": true,
+          "toggle_duration": 40
+        }
+      },
+      "collections_screen": {
+        "enabled": true,
+        "my_collections_list": {
+          "enabled": true,
+          "interval": 3,
+          "is_video": true,
+          "collection_quotes_list": {
+            "enabled": true,
+            "interval": 2,
+            "is_video": true
+          }
+        },
+        "all_quotes_list": {
+          "enabled": true,
+          "interval": 4,
+          "is_video": true,
+          "category_quotes_list": {
+            "enabled": true,
+            "interval": 2,
+            "is_video": true
+          }
+        },
+        "my_quotes_list": {
+          "enabled": true,
+          "interval": 3,
+          "is_video": true
+        }
+      },
+      "theme_screen": {
+        "enabled": true,
+        "font_styles": {
+          "enabled": true,
+          "show_rewarded": true,
+          "show_interstitial": false,
+          "frequency": 1
+        },
+        "background_colors": {
+          "enabled": true,
+          "show_rewarded": true,
+          "show_interstitial": false,
+          "frequency": 1
+        },
+        "quote_font_colors": {
+          "enabled": true,
+          "show_rewarded": true,
+          "show_interstitial": false,
+          "frequency": 1
+        },
+        "quote_font_size": {
+          "enabled": true,
+          "show_rewarded": true,
+          "show_interstitial": false,
+          "frequency": 1
+        },
+        "wallpapers": {
+          "enabled": true,
+          "show_rewarded": true,
+          "show_interstitial": false,
+          "frequency": 1
+        },
+        "wallpapers_grid": {
+          "enabled": true,
+          "interval": 6,
+          "is_video": true
+        },
+        "all_fonts_grid": {
+          "enabled": true,
+          "interval": 6,
+          "is_video": true
+        },
+        "all_colors_grid": {
+          "enabled": true,
+          "interval": 6,
+          "is_video": true
+        },
+        "standard_colors": {
+          "enabled": true,
+          "show_rewarded": true,
+          "show_interstitial": false,
+          "frequency": 1
+        }
+      },
+      "settings_screen": {
+        "enabled": true,
+        "favorites_list": {
+          "enabled": true,
+          "interval": 2,
+          "is_video": true
+        },
+        "recent_quotes_list": {
+          "enabled": true,
+          "interval": 2,
+          "is_video": true
+        }
+      }
+    }
+  }
+}
