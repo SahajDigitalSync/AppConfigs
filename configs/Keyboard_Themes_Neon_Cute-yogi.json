@@ -82,7 +82,8 @@
           }
         }
       }
-    }
+    },
+    "show_subscriptions_testflight": true
   },
   "ads_config": {
     "show_ads_android": false,
