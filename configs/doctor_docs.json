@@ -158,7 +158,7 @@
     "show_ads_ios": true,
     "network_config": {
       "active_network": "admob",
-      "enable_fallback": true,
+      "enable_fallback": false,
       "fallback_order": [
         "admob",
         "unity",
